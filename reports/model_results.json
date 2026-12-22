@@ -1,0 +1,2391 @@
+{
+  "generated_at": "2026-12-20T21:55:41",
+  "best_model": "Random Forest",
+  "selection_rule": "cross-validated macro F1 on the training set",
+  "settings": {
+    "cv_folds": 5,
+    "tuning_enabled": true,
+    "rf_search_iterations": 8,
+    "random_state": 42,
+    "test_size": 0.2,
+    "n_jobs": -1,
+    "selection_metric": "cross-validated macro F1 on the training set"
+  },
+  "notes": [
+    "Classes ['UR', 'NC-17'] have fewer training examples than the 5 CV folds, so they appear in only some validation folds. Fold metrics are averaged over the classes present in each fold (see evaluation.py)."
+  ],
+  "labels": [
+    "TV-MA",
+    "TV-14",
+    "TV-PG",
+    "R",
+    "PG-13",
+    "TV-Y7",
+    "TV-Y",
+    "PG",
+    "TV-G",
+    "NR",
+    "G",
+    "TV-Y7-FV",
+    "UR",
+    "NC-17"
+  ],
+  "n_train": 7032,
+  "n_test": 1758,
+  "train_class_counts": {
+    "TV-MA": 2564,
+    "TV-14": 1726,
+    "TV-PG": 689,
+    "R": 639,
+    "PG-13": 392,
+    "TV-Y7": 266,
+    "TV-Y": 245,
+    "PG": 230,
+    "TV-G": 176,
+    "NR": 63,
+    "G": 33,
+    "TV-Y7-FV": 5,
+    "UR": 2,
+    "NC-17": 2
+  },
+  "test_class_counts": {
+    "TV-MA": 641,
+    "TV-14": 431,
+    "TV-PG": 172,
+    "R": 160,
+    "PG-13": 98,
+    "TV-Y7": 67,
+    "TV-Y": 61,
+    "PG": 57,
+    "TV-G": 44,
+    "NR": 16,
+    "G": 8,
+    "TV-Y7-FV": 1,
+    "UR": 1,
+    "NC-17": 1
+  },
+  "models": {
+    "Dummy Baseline": {
+      "name": "Dummy Baseline",
+      "tuned": false,
+      "search_type": null,
+      "best_params": {},
+      "model_params": {
+        "constant": null,
+        "random_state": null,
+        "strategy": "most_frequent"
+      },
+      "tuning_cv_macro_f1": null,
+      "cv": {
+        "accuracy": {
+          "mean": 0.3646188888922589,
+          "std": 0.0002599357168557414
+        },
+        "macro_f1": {
+          "mean": 0.04179232083591772,
+          "std": 0.0013811969321776926
+        },
+        "weighted_f1": {
+          "mean": 0.19484849800669643,
+          "std": 0.00024065558573521128
+        },
+        "macro_precision": {
+          "mean": 0.028515382305641535,
+          "std": 0.000945175712985103
+        },
+        "macro_recall": {
+          "mean": 0.0782051282051282,
+          "std": 0.0025641025641025606
+        }
+      },
+      "test": {
+        "accuracy": 0.3646188850967008,
+        "macro_precision": 0.026044206078335772,
+        "macro_recall": 0.07142857142857142,
+        "macro_f1": 0.03817066634907402,
+        "weighted_f1": 0.19484844130636533,
+        "n_samples": 1758,
+        "n_classes_evaluated": 14,
+        "classes_absent_from_truth": []
+      },
+      "per_class": [
+        {
+          "rating": "TV-MA",
+          "precision": 0.3646188850967008,
+          "recall": 1.0,
+          "f1": 0.5343893288870363,
+          "support": 641,
+          "predicted_count": 1758,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-14",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 431,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-PG",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 172,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "R",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 160,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "PG-13",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 98,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y7",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 67,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 61,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "PG",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 57,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-G",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 44,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "NR",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 16,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "G",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y7-FV",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "UR",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "NC-17",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 0,
+          "evaluable": true
+        }
+      ],
+      "confusion_matrix": [
+        [
+          641,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          431,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          172,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          160,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          98,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          67,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          61,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          57,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          44,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "labels": [
+        "TV-MA",
+        "TV-14",
+        "TV-PG",
+        "R",
+        "PG-13",
+        "TV-Y7",
+        "TV-Y",
+        "PG",
+        "TV-G",
+        "NR",
+        "G",
+        "TV-Y7-FV",
+        "UR",
+        "NC-17"
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           G      0.000     0.000     0.000         8\n       NC-17      0.000     0.000     0.000         1\n          NR      0.000     0.000     0.000        16\n          PG      0.000     0.000     0.000        57\n       PG-13      0.000     0.000     0.000        98\n           R      0.000     0.000     0.000       160\n       TV-14      0.000     0.000     0.000       431\n        TV-G      0.000     0.000     0.000        44\n       TV-MA      0.365     1.000     0.534       641\n       TV-PG      0.000     0.000     0.000       172\n        TV-Y      0.000     0.000     0.000        61\n       TV-Y7      0.000     0.000     0.000        67\n    TV-Y7-FV      0.000     0.000     0.000         1\n          UR      0.000     0.000     0.000         1\n\n    accuracy                          0.365      1758\n   macro avg      0.026     0.071     0.038      1758\nweighted avg      0.133     0.365     0.195      1758\n",
+      "fit_seconds": 8.09,
+      "n_features_after_preprocessing": 180
+    },
+    "Decision Tree": {
+      "name": "Decision Tree",
+      "tuned": true,
+      "search_type": "grid",
+      "best_params": {
+        "class_weight": null,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "model_params": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      },
+      "tuning_cv_macro_f1": 0.3436387617204117,
+      "cv": {
+        "accuracy": {
+          "mean": 0.4735492422059586,
+          "std": 0.013882001200077387
+        },
+        "macro_f1": {
+          "mean": 0.3285097968004874,
+          "std": 0.02554871812573525
+        },
+        "weighted_f1": {
+          "mean": 0.4729470766006223,
+          "std": 0.013255417489070307
+        },
+        "macro_precision": {
+          "mean": 0.3320225583186437,
+          "std": 0.027940370057335982
+        },
+        "macro_recall": {
+          "mean": 0.32887212546406064,
+          "std": 0.024009303176600803
+        }
+      },
+      "test": {
+        "accuracy": 0.48862343572241185,
+        "macro_precision": 0.32727001514238446,
+        "macro_recall": 0.3271387025941314,
+        "macro_f1": 0.32659148276893085,
+        "weighted_f1": 0.488341920476226,
+        "n_samples": 1758,
+        "n_classes_evaluated": 14,
+        "classes_absent_from_truth": []
+      },
+      "per_class": [
+        {
+          "rating": "TV-MA",
+          "precision": 0.609717868338558,
+          "recall": 0.6068642745709828,
+          "f1": 0.6082877247849883,
+          "support": 641,
+          "predicted_count": 638,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-14",
+          "precision": 0.4426605504587156,
+          "recall": 0.44779582366589327,
+          "f1": 0.44521337946943484,
+          "support": 431,
+          "predicted_count": 436,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-PG",
+          "precision": 0.28484848484848485,
+          "recall": 0.27325581395348836,
+          "f1": 0.2789317507418398,
+          "support": 172,
+          "predicted_count": 165,
+          "evaluable": true
+        },
+        {
+          "rating": "R",
+          "precision": 0.5153374233128835,
+          "recall": 0.525,
+          "f1": 0.5201238390092879,
+          "support": 160,
+          "predicted_count": 163,
+          "evaluable": true
+        },
+        {
+          "rating": "PG-13",
+          "precision": 0.3883495145631068,
+          "recall": 0.40816326530612246,
+          "f1": 0.39800995024875624,
+          "support": 98,
+          "predicted_count": 103,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y7",
+          "precision": 0.4805194805194805,
+          "recall": 0.5522388059701493,
+          "f1": 0.5138888888888888,
+          "support": 67,
+          "predicted_count": 77,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y",
+          "precision": 0.5263157894736842,
+          "recall": 0.4918032786885246,
+          "f1": 0.5084745762711864,
+          "support": 61,
+          "predicted_count": 57,
+          "evaluable": true
+        },
+        {
+          "rating": "PG",
+          "precision": 0.5625,
+          "recall": 0.47368421052631576,
+          "f1": 0.5142857142857142,
+          "support": 57,
+          "predicted_count": 48,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-G",
+          "precision": 0.11363636363636363,
+          "recall": 0.11363636363636363,
+          "f1": 0.11363636363636363,
+          "support": 44,
+          "predicted_count": 44,
+          "evaluable": true
+        },
+        {
+          "rating": "NR",
+          "precision": 0.15789473684210525,
+          "recall": 0.1875,
+          "f1": 0.17142857142857143,
+          "support": 16,
+          "predicted_count": 19,
+          "evaluable": true
+        },
+        {
+          "rating": "G",
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 8,
+          "predicted_count": 8,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y7-FV",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "UR",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "NC-17",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 0,
+          "evaluable": true
+        }
+      ],
+      "confusion_matrix": [
+        [
+          389,
+          144,
+          39,
+          33,
+          14,
+          0,
+          0,
+          2,
+          14,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          158,
+          193,
+          45,
+          6,
+          8,
+          3,
+          0,
+          2,
+          8,
+          7,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          33,
+          62,
+          47,
+          6,
+          2,
+          4,
+          4,
+          4,
+          7,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          22,
+          16,
+          1,
+          84,
+          31,
+          0,
+          0,
+          5,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          2,
+          6,
+          32,
+          40,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          4,
+          0,
+          0,
+          37,
+          18,
+          2,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          23,
+          30,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          3,
+          9,
+          1,
+          7,
+          3,
+          0,
+          27,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          11,
+          11,
+          1,
+          0,
+          5,
+          4,
+          2,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "labels": [
+        "TV-MA",
+        "TV-14",
+        "TV-PG",
+        "R",
+        "PG-13",
+        "TV-Y7",
+        "TV-Y",
+        "PG",
+        "TV-G",
+        "NR",
+        "G",
+        "TV-Y7-FV",
+        "UR",
+        "NC-17"
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           G      0.500     0.500     0.500         8\n       NC-17      0.000     0.000     0.000         1\n          NR      0.158     0.188     0.171        16\n          PG      0.562     0.474     0.514        57\n       PG-13      0.388     0.408     0.398        98\n           R      0.515     0.525     0.520       160\n       TV-14      0.443     0.448     0.445       431\n        TV-G      0.114     0.114     0.114        44\n       TV-MA      0.610     0.607     0.608       641\n       TV-PG      0.285     0.273     0.279       172\n        TV-Y      0.526     0.492     0.508        61\n       TV-Y7      0.481     0.552     0.514        67\n    TV-Y7-FV      0.000     0.000     0.000         1\n          UR      0.000     0.000     0.000         1\n\n    accuracy                          0.489      1758\n   macro avg      0.327     0.327     0.327      1758\nweighted avg      0.489     0.489     0.488      1758\n",
+      "fit_seconds": 20.37,
+      "n_features_after_preprocessing": 180
+    },
+    "Random Forest": {
+      "name": "Random Forest",
+      "tuned": true,
+      "search_type": "random",
+      "best_params": {
+        "n_estimators": 200,
+        "min_samples_leaf": 2,
+        "max_features": 0.3,
+        "max_depth": null,
+        "class_weight": "balanced_subsample"
+      },
+      "model_params": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced_subsample",
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": 0.3,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 2,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 200,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "tuning_cv_macro_f1": 0.39710678395300275,
+      "cv": {
+        "accuracy": {
+          "mean": 0.5517633333030034,
+          "std": 0.006588504802436328
+        },
+        "macro_f1": {
+          "mean": 0.39976244876274675,
+          "std": 0.03109594273141108
+        },
+        "weighted_f1": {
+          "mean": 0.5463180523047431,
+          "std": 0.005730286438523813
+        },
+        "macro_precision": {
+          "mean": 0.3969395596870476,
+          "std": 0.0319651615224496
+        },
+        "macro_recall": {
+          "mean": 0.4111307433193665,
+          "std": 0.032877663683863335
+        }
+      },
+      "test": {
+        "accuracy": 0.537542662116041,
+        "macro_precision": 0.3431746249291369,
+        "macro_recall": 0.37142106276750086,
+        "macro_f1": 0.3536321072164286,
+        "weighted_f1": 0.5323675993017898,
+        "n_samples": 1758,
+        "n_classes_evaluated": 14,
+        "classes_absent_from_truth": []
+      },
+      "per_class": [
+        {
+          "rating": "TV-MA",
+          "precision": 0.6393939393939394,
+          "recall": 0.6583463338533542,
+          "f1": 0.6487317448116833,
+          "support": 641,
+          "predicted_count": 660,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-14",
+          "precision": 0.5167464114832536,
+          "recall": 0.5011600928074246,
+          "f1": 0.508833922261484,
+          "support": 431,
+          "predicted_count": 418,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-PG",
+          "precision": 0.30935251798561153,
+          "recall": 0.25,
+          "f1": 0.2765273311897106,
+          "support": 172,
+          "predicted_count": 139,
+          "evaluable": true
+        },
+        {
+          "rating": "R",
+          "precision": 0.5632183908045977,
+          "recall": 0.6125,
+          "f1": 0.5868263473053892,
+          "support": 160,
+          "predicted_count": 174,
+          "evaluable": true
+        },
+        {
+          "rating": "PG-13",
+          "precision": 0.46226415094339623,
+          "recall": 0.5,
+          "f1": 0.4803921568627451,
+          "support": 98,
+          "predicted_count": 106,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y7",
+          "precision": 0.4925373134328358,
+          "recall": 0.4925373134328358,
+          "f1": 0.4925373134328358,
+          "support": 67,
+          "predicted_count": 67,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y",
+          "precision": 0.48717948717948717,
+          "recall": 0.6229508196721312,
+          "f1": 0.5467625899280576,
+          "support": 61,
+          "predicted_count": 78,
+          "evaluable": true
+        },
+        {
+          "rating": "PG",
+          "precision": 0.6181818181818182,
+          "recall": 0.5964912280701754,
+          "f1": 0.6071428571428571,
+          "support": 57,
+          "predicted_count": 55,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-G",
+          "precision": 0.12903225806451613,
+          "recall": 0.09090909090909091,
+          "f1": 0.10666666666666667,
+          "support": 44,
+          "predicted_count": 31,
+          "evaluable": true
+        },
+        {
+          "rating": "NR",
+          "precision": 0.125,
+          "recall": 0.125,
+          "f1": 0.125,
+          "support": 16,
+          "predicted_count": 16,
+          "evaluable": true
+        },
+        {
+          "rating": "G",
+          "precision": 0.46153846153846156,
+          "recall": 0.75,
+          "f1": 0.5714285714285714,
+          "support": 8,
+          "predicted_count": 13,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y7-FV",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 1,
+          "evaluable": true
+        },
+        {
+          "rating": "UR",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "NC-17",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 0,
+          "evaluable": true
+        }
+      ],
+      "confusion_matrix": [
+        [
+          422,
+          125,
+          33,
+          35,
+          9,
+          1,
+          0,
+          1,
+          9,
+          6,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          154,
+          216,
+          35,
+          6,
+          7,
+          0,
+          1,
+          2,
+          7,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          38,
+          57,
+          43,
+          3,
+          1,
+          4,
+          6,
+          8,
+          9,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          15,
+          8,
+          2,
+          98,
+          31,
+          0,
+          0,
+          2,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          2,
+          1,
+          29,
+          49,
+          0,
+          0,
+          3,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          0,
+          33,
+          28,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          19,
+          38,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          5,
+          1,
+          9,
+          2,
+          0,
+          34,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          6,
+          12,
+          0,
+          0,
+          7,
+          5,
+          2,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          2,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "labels": [
+        "TV-MA",
+        "TV-14",
+        "TV-PG",
+        "R",
+        "PG-13",
+        "TV-Y7",
+        "TV-Y",
+        "PG",
+        "TV-G",
+        "NR",
+        "G",
+        "TV-Y7-FV",
+        "UR",
+        "NC-17"
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           G      0.462     0.750     0.571         8\n       NC-17      0.000     0.000     0.000         1\n          NR      0.125     0.125     0.125        16\n          PG      0.618     0.596     0.607        57\n       PG-13      0.462     0.500     0.480        98\n           R      0.563     0.613     0.587       160\n       TV-14      0.517     0.501     0.509       431\n        TV-G      0.129     0.091     0.107        44\n       TV-MA      0.639     0.658     0.649       641\n       TV-PG      0.309     0.250     0.277       172\n        TV-Y      0.487     0.623     0.547        61\n       TV-Y7      0.493     0.493     0.493        67\n    TV-Y7-FV      0.000     0.000     0.000         1\n          UR      0.000     0.000     0.000         1\n\n    accuracy                          0.538      1758\n   macro avg      0.343     0.371     0.354      1758\nweighted avg      0.529     0.538     0.532      1758\n",
+      "fit_seconds": 33.61,
+      "n_features_after_preprocessing": 180
+    },
+    "Logistic Regression": {
+      "name": "Logistic Regression",
+      "tuned": true,
+      "search_type": "grid",
+      "best_params": {
+        "C": 10.0,
+        "class_weight": null
+      },
+      "model_params": {
+        "C": 10.0,
+        "class_weight": null,
+        "dual": false,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "l1_ratio": 0.0,
+        "max_iter": 2000,
+        "n_jobs": null,
+        "penalty": "deprecated",
+        "random_state": 42,
+        "solver": "lbfgs",
+        "tol": 0.0001,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "tuning_cv_macro_f1": 0.35070040613734765,
+      "cv": {
+        "accuracy": {
+          "mean": 0.5563133327469542,
+          "std": 0.0028712276454009276
+        },
+        "macro_f1": {
+          "mean": 0.34723919694579414,
+          "std": 0.013714882311408917
+        },
+        "weighted_f1": {
+          "mean": 0.5334423798541257,
+          "std": 0.0041521874126678165
+        },
+        "macro_precision": {
+          "mean": 0.3743100874369671,
+          "std": 0.016223100785515848
+        },
+        "macro_recall": {
+          "mean": 0.3461397293168294,
+          "std": 0.01411883517661079
+        }
+      },
+      "test": {
+        "accuracy": 0.5489192263936291,
+        "macro_precision": 0.3102829718441143,
+        "macro_recall": 0.30155997955077146,
+        "macro_f1": 0.30098217702916596,
+        "weighted_f1": 0.5269265923667763,
+        "n_samples": 1758,
+        "n_classes_evaluated": 14,
+        "classes_absent_from_truth": []
+      },
+      "per_class": [
+        {
+          "rating": "TV-MA",
+          "precision": 0.6086956521739131,
+          "recall": 0.7644305772230889,
+          "f1": 0.677731673582296,
+          "support": 641,
+          "predicted_count": 805,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-14",
+          "precision": 0.5307692307692308,
+          "recall": 0.4802784222737819,
+          "f1": 0.5042630937880633,
+          "support": 431,
+          "predicted_count": 390,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-PG",
+          "precision": 0.35714285714285715,
+          "recall": 0.1744186046511628,
+          "f1": 0.234375,
+          "support": 172,
+          "predicted_count": 84,
+          "evaluable": true
+        },
+        {
+          "rating": "R",
+          "precision": 0.5260115606936416,
+          "recall": 0.56875,
+          "f1": 0.5465465465465466,
+          "support": 160,
+          "predicted_count": 173,
+          "evaluable": true
+        },
+        {
+          "rating": "PG-13",
+          "precision": 0.5,
+          "recall": 0.4387755102040816,
+          "f1": 0.4673913043478261,
+          "support": 98,
+          "predicted_count": 86,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y7",
+          "precision": 0.5217391304347826,
+          "recall": 0.5373134328358209,
+          "f1": 0.5294117647058824,
+          "support": 67,
+          "predicted_count": 69,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y",
+          "precision": 0.5138888888888888,
+          "recall": 0.6065573770491803,
+          "f1": 0.556390977443609,
+          "support": 61,
+          "predicted_count": 72,
+          "evaluable": true
+        },
+        {
+          "rating": "PG",
+          "precision": 0.5357142857142857,
+          "recall": 0.5263157894736842,
+          "f1": 0.5309734513274337,
+          "support": 57,
+          "predicted_count": 56,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-G",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 44,
+          "predicted_count": 10,
+          "evaluable": true
+        },
+        {
+          "rating": "NR",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 16,
+          "predicted_count": 7,
+          "evaluable": true
+        },
+        {
+          "rating": "G",
+          "precision": 0.25,
+          "recall": 0.125,
+          "f1": 0.16666666666666666,
+          "support": 8,
+          "predicted_count": 4,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y7-FV",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 1,
+          "evaluable": true
+        },
+        {
+          "rating": "UR",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "NC-17",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 1,
+          "evaluable": true
+        }
+      ],
+      "confusion_matrix": [
+        [
+          490,
+          98,
+          14,
+          32,
+          3,
+          0,
+          0,
+          0,
+          1,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          178,
+          207,
+          22,
+          13,
+          4,
+          0,
+          0,
+          2,
+          2,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          50,
+          65,
+          30,
+          4,
+          0,
+          5,
+          1,
+          10,
+          5,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          39,
+          3,
+          0,
+          91,
+          27,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          17,
+          4,
+          2,
+          28,
+          43,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          0,
+          0,
+          36,
+          24,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          20,
+          37,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          3,
+          3,
+          8,
+          2,
+          2,
+          30,
+          1,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          13,
+          8,
+          8,
+          0,
+          0,
+          4,
+          8,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          12,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          4,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "labels": [
+        "TV-MA",
+        "TV-14",
+        "TV-PG",
+        "R",
+        "PG-13",
+        "TV-Y7",
+        "TV-Y",
+        "PG",
+        "TV-G",
+        "NR",
+        "G",
+        "TV-Y7-FV",
+        "UR",
+        "NC-17"
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           G      0.250     0.125     0.167         8\n       NC-17      0.000     0.000     0.000         1\n          NR      0.000     0.000     0.000        16\n          PG      0.536     0.526     0.531        57\n       PG-13      0.500     0.439     0.467        98\n           R      0.526     0.569     0.547       160\n       TV-14      0.531     0.480     0.504       431\n        TV-G      0.000     0.000     0.000        44\n       TV-MA      0.609     0.764     0.678       641\n       TV-PG      0.357     0.174     0.234       172\n        TV-Y      0.514     0.607     0.556        61\n       TV-Y7      0.522     0.537     0.529        67\n    TV-Y7-FV      0.000     0.000     0.000         1\n          UR      0.000     0.000     0.000         1\n\n    accuracy                          0.549      1758\n   macro avg      0.310     0.302     0.301      1758\nweighted avg      0.519     0.549     0.527      1758\n",
+      "fit_seconds": 14.55,
+      "n_features_after_preprocessing": 180
+    },
+    "Gradient Boosting": {
+      "name": "Gradient Boosting",
+      "tuned": false,
+      "search_type": null,
+      "best_params": {},
+      "model_params": {
+        "categorical_features": "from_dtype",
+        "class_weight": null,
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "loss": "log_loss",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 100,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 20,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "tuning_cv_macro_f1": null,
+      "cv": {
+        "accuracy": {
+          "mean": 0.5701076005867837,
+          "std": 0.008582397263663307
+        },
+        "macro_f1": {
+          "mean": 0.38087509002051234,
+          "std": 0.01736896109378505
+        },
+        "weighted_f1": {
+          "mean": 0.5532380104673555,
+          "std": 0.00841190141182191
+        },
+        "macro_precision": {
+          "mean": 0.41322964440389987,
+          "std": 0.02216529652603289
+        },
+        "macro_recall": {
+          "mean": 0.3722158486493493,
+          "std": 0.016695790406867226
+        }
+      },
+      "test": {
+        "accuracy": 0.5637087599544938,
+        "macro_precision": 0.41169187488498543,
+        "macro_recall": 0.35615227973258934,
+        "macro_f1": 0.3703899041272328,
+        "weighted_f1": 0.5441924570003812,
+        "n_samples": 1758,
+        "n_classes_evaluated": 14,
+        "classes_absent_from_truth": []
+      },
+      "per_class": [
+        {
+          "rating": "TV-MA",
+          "precision": 0.6172839506172839,
+          "recall": 0.7800312012480499,
+          "f1": 0.6891798759476223,
+          "support": 641,
+          "predicted_count": 810,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-14",
+          "precision": 0.5286783042394015,
+          "recall": 0.4918793503480278,
+          "f1": 0.5096153846153846,
+          "support": 431,
+          "predicted_count": 401,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-PG",
+          "precision": 0.3626373626373626,
+          "recall": 0.19186046511627908,
+          "f1": 0.2509505703422053,
+          "support": 172,
+          "predicted_count": 91,
+          "evaluable": true
+        },
+        {
+          "rating": "R",
+          "precision": 0.5822784810126582,
+          "recall": 0.575,
+          "f1": 0.5786163522012578,
+          "support": 160,
+          "predicted_count": 158,
+          "evaluable": true
+        },
+        {
+          "rating": "PG-13",
+          "precision": 0.5294117647058824,
+          "recall": 0.45918367346938777,
+          "f1": 0.4918032786885246,
+          "support": 98,
+          "predicted_count": 85,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y7",
+          "precision": 0.4931506849315068,
+          "recall": 0.5373134328358209,
+          "f1": 0.5142857142857142,
+          "support": 67,
+          "predicted_count": 73,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y",
+          "precision": 0.47297297297297297,
+          "recall": 0.5737704918032787,
+          "f1": 0.5185185185185185,
+          "support": 61,
+          "predicted_count": 74,
+          "evaluable": true
+        },
+        {
+          "rating": "PG",
+          "precision": 0.6136363636363636,
+          "recall": 0.47368421052631576,
+          "f1": 0.5346534653465347,
+          "support": 57,
+          "predicted_count": 44,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-G",
+          "precision": 0.36363636363636365,
+          "recall": 0.09090909090909091,
+          "f1": 0.14545454545454545,
+          "support": 44,
+          "predicted_count": 11,
+          "evaluable": true
+        },
+        {
+          "rating": "NR",
+          "precision": 0.2,
+          "recall": 0.0625,
+          "f1": 0.09523809523809523,
+          "support": 16,
+          "predicted_count": 5,
+          "evaluable": true
+        },
+        {
+          "rating": "G",
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "support": 8,
+          "predicted_count": 6,
+          "evaluable": true
+        },
+        {
+          "rating": "TV-Y7-FV",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "UR",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 0,
+          "evaluable": true
+        },
+        {
+          "rating": "NC-17",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1,
+          "predicted_count": 0,
+          "evaluable": true
+        }
+      ],
+      "confusion_matrix": [
+        [
+          500,
+          97,
+          13,
+          27,
+          2,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          180,
+          212,
+          24,
+          7,
+          4,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          52,
+          64,
+          33,
+          1,
+          0,
+          5,
+          5,
+          6,
+          5,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          32,
+          8,
+          0,
+          92,
+          27,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          6,
+          1,
+          27,
+          45,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          0,
+          36,
+          27,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          22,
+          35,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          3,
+          7,
+          4,
+          6,
+          3,
+          1,
+          27,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          8,
+          9,
+          0,
+          0,
+          5,
+          6,
+          2,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          13,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "labels": [
+        "TV-MA",
+        "TV-14",
+        "TV-PG",
+        "R",
+        "PG-13",
+        "TV-Y7",
+        "TV-Y",
+        "PG",
+        "TV-G",
+        "NR",
+        "G",
+        "TV-Y7-FV",
+        "UR",
+        "NC-17"
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n           G      1.000     0.750     0.857         8\n       NC-17      0.000     0.000     0.000         1\n          NR      0.200     0.062     0.095        16\n          PG      0.614     0.474     0.535        57\n       PG-13      0.529     0.459     0.492        98\n           R      0.582     0.575     0.579       160\n       TV-14      0.529     0.492     0.510       431\n        TV-G      0.364     0.091     0.145        44\n       TV-MA      0.617     0.780     0.689       641\n       TV-PG      0.363     0.192     0.251       172\n        TV-Y      0.473     0.574     0.519        61\n       TV-Y7      0.493     0.537     0.514        67\n    TV-Y7-FV      0.000     0.000     0.000         1\n          UR      0.000     0.000     0.000         1\n\n    accuracy                          0.564      1758\n   macro avg      0.412     0.356     0.370      1758\nweighted avg      0.543     0.564     0.544      1758\n",
+      "fit_seconds": 21.78,
+      "n_features_after_preprocessing": 180
+    }
+  },
+  "grouped_experiment": {
+    "model": "Random Forest",
+    "groups": {
+      "Kids (all ages)": [
+        "TV-Y",
+        "TV-Y7",
+        "TV-Y7-FV",
+        "TV-G",
+        "G"
+      ],
+      "Parental guidance": [
+        "TV-PG",
+        "PG"
+      ],
+      "Teens (13/14+)": [
+        "TV-14",
+        "PG-13"
+      ],
+      "Adults (17/18+)": [
+        "TV-MA",
+        "R",
+        "NC-17"
+      ],
+      "Unrated": [
+        "NR",
+        "UR"
+      ]
+    },
+    "why": "Ratings within a group carry very similar age guidance (e.g. TV-14 and PG-13), so confusing them is a smaller mistake. The experiment quantifies how much of the error comes from those near-neighbour confusions.",
+    "caveat": "TV (TV-xx) and film (MPAA) systems are not perfectly equivalent; groups are approximate.",
+    "train_group_counts": {
+      "Adults (17/18+)": 3205,
+      "Teens (13/14+)": 2118,
+      "Parental guidance": 919,
+      "Kids (all ages)": 725,
+      "Unrated": 65
+    },
+    "cv": {
+      "accuracy": {
+        "mean": 0.6285583866887874,
+        "std": 0.01155905253619011
+      },
+      "macro_f1": {
+        "mean": 0.51480866599307,
+        "std": 0.023328573441212645
+      },
+      "weighted_f1": {
+        "mean": 0.6227083117551169,
+        "std": 0.011251917245841086
+      },
+      "macro_precision": {
+        "mean": 0.5312617486268467,
+        "std": 0.031197474227643535
+      },
+      "macro_recall": {
+        "mean": 0.5043058282277805,
+        "std": 0.01902957164087209
+      }
+    },
+    "test": {
+      "accuracy": 0.6274175199089875,
+      "macro_precision": 0.5427652530893342,
+      "macro_recall": 0.5208580449626226,
+      "macro_f1": 0.5302209205211785,
+      "weighted_f1": 0.6225607414465878,
+      "n_samples": 1758,
+      "n_classes_evaluated": 5,
+      "classes_absent_from_truth": []
+    },
+    "majority_baseline_accuracy_test": 0.45620022753128553,
+    "per_class": [
+      {
+        "rating": "Adults (17/18+)",
+        "precision": 0.6900921658986175,
+        "recall": 0.7468827930174564,
+        "f1": 0.7173652694610778,
+        "support": 802,
+        "predicted_count": 868,
+        "evaluable": true
+      },
+      {
+        "rating": "Teens (13/14+)",
+        "precision": 0.5271317829457365,
+        "recall": 0.5141776937618148,
+        "f1": 0.5205741626794258,
+        "support": 529,
+        "predicted_count": 516,
+        "evaluable": true
+      },
+      {
+        "rating": "Parental guidance",
+        "precision": 0.4594594594594595,
+        "recall": 0.37117903930131,
+        "f1": 0.4106280193236715,
+        "support": 229,
+        "predicted_count": 185,
+        "evaluable": true
+      },
+      {
+        "rating": "Kids (all ages)",
+        "precision": 0.8228571428571428,
+        "recall": 0.7955801104972375,
+        "f1": 0.8089887640449438,
+        "support": 181,
+        "predicted_count": 175,
+        "evaluable": true
+      },
+      {
+        "rating": "Unrated",
+        "precision": 0.21428571428571427,
+        "recall": 0.17647058823529413,
+        "f1": 0.1935483870967742,
+        "support": 17,
+        "predicted_count": 14,
+        "evaluable": true
+      }
+    ],
+    "confusion_matrix": [
+      [
+        599,
+        158,
+        33,
+        4,
+        8
+      ],
+      [
+        206,
+        272,
+        46,
+        3,
+        2
+      ],
+      [
+        42,
+        77,
+        85,
+        24,
+        1
+      ],
+      [
+        10,
+        7,
+        20,
+        144,
+        0
+      ],
+      [
+        11,
+        2,
+        1,
+        0,
+        3
+      ]
+    ],
+    "labels": [
+      "Adults (17/18+)",
+      "Teens (13/14+)",
+      "Parental guidance",
+      "Kids (all ages)",
+      "Unrated"
+    ]
+  },
+  "library_versions": {
+    "python": "3.15.0",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  }
+}

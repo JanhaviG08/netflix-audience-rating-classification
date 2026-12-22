@@ -1,0 +1,162 @@
+{
+  "model": "Random Forest",
+  "groups": {
+    "Kids (all ages)": [
+      "TV-Y",
+      "TV-Y7",
+      "TV-Y7-FV",
+      "TV-G",
+      "G"
+    ],
+    "Parental guidance": [
+      "TV-PG",
+      "PG"
+    ],
+    "Teens (13/14+)": [
+      "TV-14",
+      "PG-13"
+    ],
+    "Adults (17/18+)": [
+      "TV-MA",
+      "R",
+      "NC-17"
+    ],
+    "Unrated": [
+      "NR",
+      "UR"
+    ]
+  },
+  "why": "Ratings within a group carry very similar age guidance (e.g. TV-14 and PG-13), so confusing them is a smaller mistake. The experiment quantifies how much of the error comes from those near-neighbour confusions.",
+  "caveat": "TV (TV-xx) and film (MPAA) systems are not perfectly equivalent; groups are approximate.",
+  "train_group_counts": {
+    "Adults (17/18+)": 3205,
+    "Teens (13/14+)": 2118,
+    "Parental guidance": 919,
+    "Kids (all ages)": 725,
+    "Unrated": 65
+  },
+  "cv": {
+    "accuracy": {
+      "mean": 0.6285583866887874,
+      "std": 0.01155905253619011
+    },
+    "macro_f1": {
+      "mean": 0.51480866599307,
+      "std": 0.023328573441212645
+    },
+    "weighted_f1": {
+      "mean": 0.6227083117551169,
+      "std": 0.011251917245841086
+    },
+    "macro_precision": {
+      "mean": 0.5312617486268467,
+      "std": 0.031197474227643535
+    },
+    "macro_recall": {
+      "mean": 0.5043058282277805,
+      "std": 0.01902957164087209
+    }
+  },
+  "test": {
+    "accuracy": 0.6274175199089875,
+    "macro_precision": 0.5427652530893342,
+    "macro_recall": 0.5208580449626226,
+    "macro_f1": 0.5302209205211785,
+    "weighted_f1": 0.6225607414465878,
+    "n_samples": 1758,
+    "n_classes_evaluated": 5,
+    "classes_absent_from_truth": []
+  },
+  "majority_baseline_accuracy_test": 0.45620022753128553,
+  "per_class": [
+    {
+      "rating": "Adults (17/18+)",
+      "precision": 0.6900921658986175,
+      "recall": 0.7468827930174564,
+      "f1": 0.7173652694610778,
+      "support": 802,
+      "predicted_count": 868,
+      "evaluable": true
+    },
+    {
+      "rating": "Teens (13/14+)",
+      "precision": 0.5271317829457365,
+      "recall": 0.5141776937618148,
+      "f1": 0.5205741626794258,
+      "support": 529,
+      "predicted_count": 516,
+      "evaluable": true
+    },
+    {
+      "rating": "Parental guidance",
+      "precision": 0.4594594594594595,
+      "recall": 0.37117903930131,
+      "f1": 0.4106280193236715,
+      "support": 229,
+      "predicted_count": 185,
+      "evaluable": true
+    },
+    {
+      "rating": "Kids (all ages)",
+      "precision": 0.8228571428571428,
+      "recall": 0.7955801104972375,
+      "f1": 0.8089887640449438,
+      "support": 181,
+      "predicted_count": 175,
+      "evaluable": true
+    },
+    {
+      "rating": "Unrated",
+      "precision": 0.21428571428571427,
+      "recall": 0.17647058823529413,
+      "f1": 0.1935483870967742,
+      "support": 17,
+      "predicted_count": 14,
+      "evaluable": true
+    }
+  ],
+  "confusion_matrix": [
+    [
+      599,
+      158,
+      33,
+      4,
+      8
+    ],
+    [
+      206,
+      272,
+      46,
+      3,
+      2
+    ],
+    [
+      42,
+      77,
+      85,
+      24,
+      1
+    ],
+    [
+      10,
+      7,
+      20,
+      144,
+      0
+    ],
+    [
+      11,
+      2,
+      1,
+      0,
+      3
+    ]
+  ],
+  "labels": [
+    "Adults (17/18+)",
+    "Teens (13/14+)",
+    "Parental guidance",
+    "Kids (all ages)",
+    "Unrated"
+  ]
+}

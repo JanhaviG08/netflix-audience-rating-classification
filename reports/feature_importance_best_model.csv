@@ -1,0 +1,41 @@
+feature,importance,group,kind
+numeric__duration_minutes,0.1567977545719482,numeric,impurity importance
+numeric__release_year,0.09702176991559151,numeric,impurity importance
+numeric__years_to_netflix,0.08599141664216228,numeric,impurity importance
+numeric__month_added,0.08294227207388394,numeric,impurity importance
+numeric__year_added,0.08251263844834568,numeric,impurity importance
+genre__Children & Family Movies,0.059242161500352004,genre,impurity importance
+numeric__n_genres,0.034813492852307164,numeric,impurity importance
+genre__Comedies,0.028874454358048324,genre,impurity importance
+genre__Kids' TV,0.027266852317599264,genre,impurity importance
+genre__Independent Movies,0.026518283664593557,genre,impurity importance
+genre__International Movies,0.021252537654636052,genre,impurity importance
+country__United States,0.01998627209849576,country,impurity importance
+country__United Kingdom,0.01937491551536248,country,impurity importance
+numeric__n_directors,0.019308254211019716,numeric,impurity importance
+genre__Action & Adventure,0.01901995517375206,genre,impurity importance
+genre__Romantic Movies,0.017143134791966108,genre,impurity importance
+numeric__n_seasons,0.013198751387232543,numeric,impurity importance
+genre__Dramas,0.012888129529236715,genre,impurity importance
+country__India,0.012583449192671297,country,impurity importance
+genre__Documentaries,0.012110975890118723,genre,impurity importance
+numeric__director_known,0.011872938430441678,numeric,impurity importance
+country__France,0.011398648658283727,country,impurity importance
+genre__TV Dramas,0.005983215654230252,genre,impurity importance
+director__Suhas Kadav,0.005650897812736399,director,impurity importance
+genre__Music & Musicals,0.00526410422644836,genre,impurity importance
+genre__International TV Shows,0.0050570521695947595,genre,impurity importance
+type__type_Movie,0.0048551927207174375,type,impurity importance
+country__Canada,0.004406645116469013,country,impurity importance
+country__Denmark,0.0041040243674715015,country,impurity importance
+genre__TV Comedies,0.0040967005980661626,genre,impurity importance
+numeric__country_known,0.0038417089469097573,numeric,impurity importance
+genre__Thrillers,0.003729475579333521,genre,impurity importance
+genre__Reality TV,0.003673162395644155,genre,impurity importance
+genre__Sci-Fi & Fantasy,0.003645754207487327,genre,impurity importance
+country__Pakistan,0.0034506407360147965,country,impurity importance
+type__type_TV Show,0.0033764892865463746,type,impurity importance
+genre__Crime TV Shows,0.003365962839947616,genre,impurity importance
+genre__Stand-Up Comedy,0.0032624081619463973,genre,impurity importance
+genre__Movies,0.003219348058256174,genre,impurity importance
+numeric__n_countries,0.003181478559100692,numeric,impurity importance

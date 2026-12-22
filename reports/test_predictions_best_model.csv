@@ -1,0 +1,1759 @@
+title,true_rating,predicted_rating,confidence,correct
+Angelina Ballerina,TV-Y,TV-Y,0.433,True
+Friday Night Lights,TV-14,TV-14,0.4008,True
+Ascharyachakit!,TV-MA,TV-MA,0.3992,True
+Ray,TV-MA,TV-MA,0.5601,True
+Kaakan,TV-PG,TV-14,0.7286,False
+Raising the Bar,TV-Y,TV-PG,0.2963,False
+Maz Jobrani: Immigrant,TV-14,TV-MA,0.7676,False
+After,PG-13,PG-13,0.2956,True
+Brooklyn's Finest,R,PG-13,0.4976,False
+Hilda,TV-Y7,TV-Y,0.7021,False
+Jack Whitehall: Travels with My Father,TV-MA,TV-PG,0.3033,False
+Requiem,TV-MA,TV-MA,0.5591,True
+The Murder Detectives,TV-MA,TV-14,0.3443,False
+"Love, Chunibyo & Other Delusions!",TV-PG,TV-14,0.4462,False
+The Delivery Boy,TV-14,TV-MA,0.3417,False
+ADAM SANDLER 100% FRESH,TV-MA,TV-MA,0.8278,True
+This Is the Life,TV-MA,PG-13,0.378,False
+Penguin Bloom,TV-14,TV-PG,0.3265,False
+Christine,R,R,0.7995,True
+Holly Star,PG,PG,0.2973,True
+Snow Day,PG,PG,0.8694,True
+10 jours en or,TV-14,TV-MA,0.4023,False
+Discovering Bigfoot,TV-MA,TV-MA,0.5281,True
+Scandal,TV-14,TV-MA,0.6183,False
+Lokillo: Nothing's the Same,TV-MA,TV-MA,0.6957,True
+Emicida: AmarElo - Live in São Paulo,TV-MA,TV-MA,0.4771,True
+The American President,PG-13,PG-13,0.6556,True
+A Very Secret Service,TV-MA,TV-MA,0.6676,True
+Sleepless Society: Two Pillows & A Lost Soul,TV-MA,TV-MA,0.9398,True
+Girl from Nowhere,TV-MA,TV-MA,0.8075,True
+The spiral,TV-MA,TV-MA,0.257,True
+Post Mortem: No One Dies in Skarnes,TV-MA,TV-MA,0.6711,True
+A Twelve Year Night,TV-MA,TV-MA,0.4467,True
+Only Mine,TV-14,TV-14,0.4094,True
+Heaven's Garden,TV-MA,TV-14,0.5456,False
+Quigley Down Under,PG-13,R,0.4584,False
+Mobile Suit Gundam Hathaway,TV-14,TV-MA,0.4373,False
+LA Originals,TV-MA,TV-MA,0.3519,True
+Saving Zoë,R,R,0.3091,True
+Arthur,PG-13,PG-13,0.4519,True
+Curtiz,TV-MA,TV-14,0.4006,False
+Wazir,TV-14,TV-14,0.5819,True
+Kantaro: The Sweet Tooth Salaryman,TV-PG,TV-MA,0.3785,False
+Umrika,TV-MA,TV-MA,0.4559,True
+Liv and Maddie,TV-G,TV-Y7,0.7625,False
+"As Above, So Below",R,R,0.5625,True
+Trailer Park Boys: The Movie,R,R,0.5219,True
+Robocar Poli,TV-Y,TV-Y,0.4201,True
+Goedam,TV-MA,TV-MA,0.7005,True
+Vai Anitta,TV-MA,TV-PG,0.512,False
+The Dark Side of Life: Mumbai City,TV-MA,TV-14,0.6058,False
+Kickboxer: Vengeance,TV-MA,TV-MA,0.3338,True
+La Leyenda del Diamante,TV-MA,TV-MA,0.3662,True
+Withdrawn,TV-MA,TV-MA,0.6096,True
+The Unmarried Wife,TV-MA,TV-14,0.5472,False
+The Brawler,TV-MA,TV-MA,0.5759,True
+Because This Is My First Life,TV-14,TV-MA,0.6472,False
+Outback Truckers,TV-MA,TV-PG,0.5268,False
+The Nutcracker and the Four Realms,PG,PG,0.521,True
+The Binding,TV-MA,TV-MA,0.6697,True
+Middle Men,R,R,0.7243,True
+Sam Kinison: The Scream Continues,TV-MA,TV-G,0.3831,False
+Lucky Days,TV-PG,TV-PG,0.4395,True
+Y.M.I.: Yeh Mera India,TV-MA,TV-14,0.329,False
+"El Pepe, a Supreme Life",TV-14,TV-MA,0.3638,False
+Dating Around,TV-MA,TV-14,0.2839,False
+Empire of Scents,TV-14,TV-MA,0.3083,False
+Demetri Martin: Live (At the Time),TV-MA,TV-MA,0.8197,True
+The Mitchells vs. The Machines,PG,TV-Y7,0.6567,False
+Despite Everything,TV-MA,TV-MA,0.7181,True
+Paranoia,PG-13,R,0.6233,False
+Immortal Classic,TV-14,TV-14,0.5396,True
+Red Dot,TV-MA,TV-MA,0.608,True
+Bloodride,TV-MA,TV-MA,0.817,True
+SPF-18,PG-13,TV-MA,0.4442,False
+"Oh, Hello On Broadway",TV-MA,TV-MA,0.5423,True
+Bathtubs Over Broadway,PG-13,TV-MA,0.4494,False
+Nadiya’s Time to Eat,TV-G,TV-PG,0.4911,False
+Dhobi Ghat (Mumbai Diaries),TV-MA,TV-14,0.5356,False
+The Homecoming,TV-PG,TV-Y7,0.2818,False
+Tezz,TV-MA,TV-MA,0.2642,True
+Kill Me If You Dare,TV-14,TV-MA,0.5478,False
+The Bleeder,R,R,0.5413,True
+Dance Dreams: Hot Chocolate Nutcracker,TV-PG,TV-G,0.2927,False
+Residue,TV-MA,R,0.6434,False
+Mariah Carey's Merriest Christmas,TV-G,TV-Y7,0.2776,False
+Trotsky,TV-MA,TV-14,0.515,False
+Out of Life,TV-MA,R,0.4293,False
+Afronta! Facing It!,TV-PG,TV-MA,0.4515,False
+Jinn,TV-MA,TV-MA,0.7873,True
+The World Is Not Enough,PG-13,PG-13,0.7804,True
+Gurren Lagann,TV-14,TV-14,0.4391,True
+LEGO Elves: Secrets of Elvendale,TV-Y7,TV-Y,0.5897,False
+Tinker Bell and the Legend of the NeverBeast,G,G,0.4164,True
+Legend of the Naga Pearls,TV-MA,TV-MA,0.5102,True
+Anthony Jeselnik: Thoughts and Prayers,TV-MA,TV-MA,0.8634,True
+Money Heist: The Phenomenon,TV-MA,TV-G,0.5388,False
+Somebody Feed Phil,TV-14,TV-PG,0.3481,False
+Rocko's Modern Life: Static Cling,TV-Y7,TV-Y,0.5082,False
+Rim of the World,TV-14,TV-MA,0.5386,False
+"Liar, Liar, Vampire",TV-PG,TV-Y,0.3497,False
+A Monster Calls,PG-13,R,0.4905,False
+The Darkest Dawn,TV-MA,TV-MA,0.2207,True
+Tayo the Little Bus Movie: Mission Ace,TV-Y7,TV-Y,0.3641,False
+The Fury of a Patient Man,TV-MA,TV-MA,0.6161,True
+Oh My Ghost 2,TV-MA,TV-MA,0.7281,True
+Taramani,TV-MA,TV-MA,0.4469,True
+Rurouni Kenshin: The Beginning,TV-MA,TV-14,0.3403,False
+An American Tail: Fievel Goes West,G,G,0.8115,True
+Mission of Honor,TV-MA,R,0.6111,False
+Article 15,TV-MA,TV-14,0.5435,False
+Hotel Beau Séjour,TV-14,TV-MA,0.7659,False
+Twirlywoos,TV-Y,TV-Y,0.8073,True
+Barbecue,TV-MA,TV-MA,0.4237,True
+Running for Grace,TV-14,PG-13,0.3382,False
+Secrets of Scotland Yard,TV-14,TV-PG,0.7018,False
+Hari Kondabolu: Warn Your Relatives,TV-MA,TV-MA,0.9017,True
+Captain Underpants Mega Blissmas,TV-Y7,TV-Y,0.7118,False
+High & Low The Movie,TV-MA,TV-MA,0.4248,True
+Duniya,TV-14,TV-14,0.8204,True
+Nothing to Hide,TV-MA,TV-MA,0.6904,True
+Pablo Escobar: Angel or Demon?,NR,TV-MA,0.3052,False
+Pokémon the Series,TV-Y7,TV-Y7,0.6111,True
+Mirai,PG,PG,0.3211,True
+50 First Dates,PG-13,PG-13,0.6436,True
+Sliver,R,R,0.511,True
+Khushi,TV-14,TV-PG,0.4991,False
+Sex and the City 2,R,PG-13,0.5405,False
+Camarón: The Film,TV-14,TV-MA,0.497,False
+Winnie,TV-14,TV-MA,0.4199,False
+Pacific Rim: The Black,TV-14,TV-MA,0.2793,False
+Mystery Science Theater 3000,TV-14,TV-PG,0.313,False
+Mike Birbiglia: My Girlfriend's Boyfriend,TV-14,TV-MA,0.4896,False
+One Day We'll Talk About Today,TV-G,TV-MA,0.3798,False
+To and From New York,TV-MA,NR,0.247,False
+Samarppanam,TV-PG,TV-14,0.4169,False
+Trailer Park Boys Live at the North Pole,TV-MA,R,0.398,False
+Taj Mahal 1989,TV-MA,TV-MA,0.5524,True
+Tini: The New Life of Violetta,G,PG,0.3315,False
+The Incident,TV-MA,TV-MA,0.348,True
+Seven Pounds,PG-13,PG-13,0.8434,True
+Still,TV-MA,TV-MA,0.5845,True
+Socha Na Tha,TV-14,TV-14,0.5101,True
+How I Became a Superhero,TV-MA,TV-MA,0.5285,True
+The Lovely Bones,PG-13,R,0.2917,False
+Ari Shaffir: Double Negative,TV-MA,TV-MA,0.5003,True
+Rhyme Time Town,TV-Y,TV-Y7,0.491,False
+NCIS,TV-14,TV-14,0.62,True
+Metro,TV-14,TV-14,0.6912,True
+Rabbids Invasion,TV-Y7,TV-Y7,0.4684,True
+Life's Speed Bump,TV-14,TV-14,0.5636,True
+Under the Black Moonlight,TV-14,TV-14,0.6861,True
+Up Among The Stars,TV-MA,TV-MA,0.6662,True
+Ram Prasad Ki Tehrvi,TV-14,TV-MA,0.4616,False
+Internet Famous,TV-14,NR,0.2996,False
+Marlon Wayans: Woke-ish,TV-MA,TV-MA,0.7731,True
+Battlefish,TV-MA,TV-PG,0.5133,False
+Kyaa Super Kool Hain Hum,TV-MA,TV-14,0.6001,False
+The Sweetest Thing,R,PG-13,0.6939,False
+Playing for Time,TV-14,R,0.2982,False
+Wadi,TV-14,TV-14,0.5969,True
+Chappie,R,PG-13,0.597,False
+About Time,R,R,0.327,True
+Loyiso Gola: Unlearning,TV-MA,TV-MA,0.6255,True
+Rascal Does Not Dream of Bunny Girl Senpai,TV-14,TV-14,0.5514,True
+The Death and Life of Marsha P. Johnson,TV-MA,TV-MA,0.4285,True
+La Gran Ilusión,TV-14,TV-14,0.2563,True
+In The Dark,TV-14,TV-MA,0.8979,False
+Devrai,TV-PG,TV-14,0.6971,False
+All Hail King Julien,TV-Y7,TV-Y7,0.6058,True
+Beiimaan Love,TV-MA,TV-14,0.4471,False
+Magic Phone,TV-PG,TV-PG,0.5655,True
+Lion Pride,TV-MA,TV-14,0.5345,False
+"Love, Rosie",R,TV-14,0.5539,False
+Lizzie Borden Took an Ax,TV-14,NR,0.2906,False
+Zoé: Panoramas,TV-MA,TV-MA,0.4163,True
+Queen of the Desert,PG-13,R,0.5058,False
+Frat Star,TV-MA,TV-MA,0.3931,True
+Manoranjan,TV-14,TV-PG,0.5175,False
+House at the End of the Street,PG-13,R,0.4983,False
+Hostel: Part III,R,R,0.4998,True
+Rosemary's Baby,R,G,0.4727,False
+Villain,R,R,0.4096,True
+Isi & Ossi,TV-MA,TV-MA,0.4301,True
+Korean Cold Noodle Rhapsody,TV-PG,TV-PG,0.3675,True
+Illang: The Wolf Brigade,TV-MA,TV-MA,0.5687,True
+A Christmas Special: Miraculous: Tales of Ladybug & Cat Noir,TV-Y7,TV-Y,0.3308,False
+Norman Lear: Just Another Version of You,TV-MA,NR,0.3684,False
+Shadow,TV-14,TV-MA,0.4496,False
+Faraar,TV-14,TV-14,0.3693,True
+Solo: A Star Wars Story,PG-13,PG-13,0.4854,True
+Elliot the Littlest Reindeer,PG,PG,0.4001,True
+Rowdy Rathore,TV-14,TV-14,0.8483,True
+Attitude Test,TV-14,TV-MA,0.4019,False
+"Nevertheless,",TV-14,TV-14,0.5113,True
+Train to Busan,TV-MA,TV-MA,0.4133,True
+Masters of the Universe: Revelation,TV-PG,TV-MA,0.4407,False
+Dharam Sankat Mein,TV-PG,TV-14,0.5986,False
+Nasha,TV-14,TV-14,0.663,True
+Parker,R,R,0.8259,True
+Home for Christmas,TV-MA,TV-MA,0.5771,True
+30 Rock,TV-14,TV-14,0.5957,True
+Sleeping with Other People,R,R,0.6805,True
+Animal Crackers,TV-Y7,TV-Y7,0.4263,True
+In the Shadow of the Moon,TV-MA,R,0.5531,False
+Mythomaniac,TV-MA,TV-MA,0.8643,True
+Justice in the City,TV-14,TV-14,0.7077,True
+Wish You,TV-PG,TV-MA,0.5688,False
+Legend Quest,TV-Y7,TV-Y,0.5012,False
+New Money,TV-14,TV-14,0.4912,True
+Happy New Year,TV-14,TV-14,0.4656,True
+The Dig,PG-13,TV-MA,0.4969,False
+The Talented Mr. Ripley,R,R,0.6821,True
+Last Night,R,R,0.556,True
+Sarah Silverman A Speck of Dust,TV-MA,TV-MA,0.939,True
+Lu Over the Wall,PG,PG-13,0.3583,False
+Kenny Sebastian: The Most Interesting Person in the Room,TV-MA,TV-MA,0.8351,True
+Michael McIntyre: Showman,TV-MA,TV-MA,0.8888,True
+Sadece Sen,TV-MA,TV-14,0.3693,False
+SWORDGAI The Animation,TV-MA,TV-14,0.5025,False
+Jeff Dunham: All Over the Map,TV-MA,TV-MA,0.3832,True
+Switched,TV-MA,TV-MA,0.6498,True
+The Innocence Files,TV-MA,TV-MA,0.9754,True
+AlRawabi School for Girls,TV-14,TV-MA,0.6679,False
+Santa Banta Pvt Ltd,TV-14,TV-14,0.6117,True
+Patient Seventeen,TV-14,TV-PG,0.3992,False
+Dum,TV-14,TV-14,0.5304,True
+Fukrey Boyzzz: Space Mein Fukrapanti,TV-Y7,TV-Y7,0.411,True
+The Twilight Saga: Breaking Dawn: Part 1,PG-13,PG-13,0.8474,True
+Until Dawn,TV-MA,TV-G,0.3133,False
+Growing up and other problems,TV-14,TV-MA,0.5389,False
+North & South,NR,TV-14,0.4349,False
+Christmas in the Smokies,TV-G,PG,0.4796,False
+Comedians in Cars Getting Coffee,TV-14,TV-MA,0.6683,False
+The Truth,TV-14,TV-14,0.5663,True
+The Daughter,TV-MA,R,0.3869,False
+The Pharmacist,TV-MA,TV-MA,0.6822,True
+Click,PG-13,PG-13,0.7264,True
+Iron Man: Armored Adventures,TV-Y7,TV-Y,0.4622,False
+W.E.,R,PG-13,0.5849,False
+National Treasure,PG,PG,0.7065,True
+Two Sentence Horror Stories,TV-14,TV-MA,0.5196,False
+J-Style Trip,TV-14,TV-G,0.3642,False
+A Taiwanese Tale of Two Cities,TV-MA,TV-MA,0.5396,True
+Frozen Planet: On Thin Ice,TV-PG,TV-PG,0.4061,True
+Monster Hunter: Legends of the Guild,TV-PG,TV-Y,0.3405,False
+Logan's Run,PG,PG,0.5298,True
+Fate: The Winx Saga - The Afterparty,TV-14,TV-MA,0.3171,False
+Black Money Love,TV-MA,TV-14,0.496,False
+반드시 잡는다,TV-MA,TV-MA,0.8071,True
+3 Days to Kill,PG-13,R,0.7286,False
+LeapFrog: Numberland,TV-Y,TV-Y,0.6215,True
+Another Miss Oh,TV-MA,TV-14,0.8394,False
+Budhia Singh: Born to Run,TV-MA,TV-14,0.5008,False
+Record of Youth,TV-14,TV-14,0.5224,True
+JoJo's Bizarre Adventure,TV-MA,TV-MA,0.5016,True
+Generation Iron 2,PG-13,TV-MA,0.4887,False
+Sons of the Caliphate,TV-14,TV-MA,0.6969,False
+Aashayein,TV-14,TV-14,0.5141,True
+Fary Is the New Black,TV-MA,TV-MA,0.8486,True
+I Am Vengeance,R,R,0.3324,True
+Benji: Off the Leash,PG,PG,0.6503,True
+Here Alone,TV-MA,R,0.4716,False
+Band Aid,R,R,0.5611,True
+LEGO Marvel Spider-Man: Vexed by Venom,TV-Y,TV-Y,0.453,True
+Nate Bargatze: The Greatest Average American,TV-G,TV-MA,0.5078,False
+Soul Robbers,TV-14,TV-MA,0.4696,False
+Return of the Prodigal Son,TV-MA,TV-14,0.4957,False
+Heaven Without People,TV-MA,TV-14,0.5137,False
+The Wiggles,TV-Y,TV-Y,0.7136,True
+Bulbbul,TV-MA,TV-14,0.5106,False
+Rats,NR,TV-PG,0.2572,False
+Galih dan Ratna,TV-PG,TV-14,0.4581,False
+Dear Ex,TV-MA,TV-MA,0.6041,True
+World's Weirdest Homes,TV-PG,TV-Y,0.3238,False
+Bunk'd,TV-G,TV-Y7,0.6529,False
+Click for Murder,TV-14,TV-MA,0.4964,False
+Don't Crack Under Pressure III,TV-14,TV-MA,0.3848,False
+Once In A Lifetime Sessions with Moby,TV-14,TV-MA,0.5782,False
+Jatts in Golmaal,TV-PG,TV-14,0.6032,False
+Aussie Gold Hunters,TV-MA,TV-PG,0.5578,False
+Expedition Happiness,TV-PG,TV-MA,0.3575,False
+Time Share,TV-MA,TV-MA,0.5191,True
+Miraculous: Tales of Ladybug & Cat Noir,TV-Y7,TV-Y7,0.5114,True
+Troy: The Odyssey,TV-MA,R,0.5922,False
+Tikli and Laxmi Bomb,TV-MA,TV-14,0.5476,False
+Paheli,TV-PG,TV-14,0.6088,False
+John & Yoko: Above Us Only Sky,TV-MA,TV-MA,0.4261,True
+Jimi Hendrix,R,PG,0.3927,False
+Tallulah,TV-MA,TV-MA,0.4309,True
+Sweet Girl,R,PG-13,0.4771,False
+Step Brothers,R,PG-13,0.6537,False
+Moor,TV-14,TV-14,0.3824,True
+Dharmakshetra,TV-PG,TV-14,0.4216,False
+Department,TV-MA,TV-14,0.7134,False
+Tortilla Soup,PG-13,PG-13,0.3892,True
+The Highwaymen,R,R,0.4475,True
+A Family Man,R,R,0.5504,True
+Squared Love,TV-14,TV-MA,0.4005,False
+Million Pound Menu,TV-MA,TV-PG,0.4484,False
+Akame ga Kill!,TV-14,TV-14,0.4924,True
+The Joel McHale Show with Joel McHale,TV-MA,TV-MA,0.5949,True
+Rustom,TV-14,TV-MA,0.4149,False
+Mascots,TV-MA,NR,0.4836,False
+Abnormal Summit,TV-PG,TV-MA,0.4305,False
+Jack of all Trades,TV-MA,TV-MA,0.4225,True
+Power Rangers Time Force,TV-Y7,TV-Y7,0.9646,True
+Survivor,TV-14,TV-14,0.3782,True
+Kyaa Kool Hain Hum 3,TV-MA,TV-14,0.5667,False
+Dave Chappelle: Sticks & Stones,TV-MA,TV-MA,0.9535,True
+Indiana Jones and the Kingdom of the Crystal Skull,PG-13,PG,0.7402,False
+The Eddy,TV-MA,TV-MA,0.6146,True
+Sunderland 'Til I Die,TV-MA,TV-PG,0.3469,False
+YG Future Strategy Office,TV-MA,TV-MA,0.5339,True
+The Adventures of Sharkboy and Lavagirl,PG,PG,0.5505,True
+The Dark Crystal: Age of Resistance,TV-PG,TV-MA,0.6478,False
+Behind the Curve,TV-14,TV-MA,0.5171,False
+Bawarchi,TV-PG,TV-PG,0.4302,True
+Mr. Iglesias,TV-14,TV-MA,0.5463,False
+What Did I Mess,TV-14,TV-14,0.4494,True
+Agyaat,TV-14,TV-14,0.4737,True
+Baewatch: Parental Guidance,TV-MA,TV-14,0.3591,False
+Zindagi Na Milegi Dobara,TV-14,TV-14,0.8103,True
+Team Kaylie,TV-PG,TV-Y,0.3885,False
+Guru Aur Bhole,TV-Y7,TV-Y7,0.4484,True
+Paranoid,TV-MA,TV-MA,0.6977,True
+QB1: Beyond the Lights,TV-14,TV-MA,0.3471,False
+Ricardo Quevedo: Los amargados somos más,TV-MA,TV-MA,0.7284,True
+The King's Avatar,TV-MA,TV-14,0.4669,False
+Extraction,R,R,0.6144,True
+Kajraare,TV-14,TV-14,0.452,True
+Robot Trains,TV-Y7,TV-Y,0.5544,False
+Heal,TV-14,TV-MA,0.3456,False
+Milk,R,R,0.4384,True
+Twinsanity,TV-MA,TV-MA,0.6166,True
+Back of the Net,TV-Y,PG,0.4009,False
+Watership Down,TV-PG,TV-MA,0.4947,False
+I Will Follow,TV-14,R,0.4357,False
+Asoka,R,TV-14,0.5184,False
+Hot Girls Wanted: Turned On,TV-MA,TV-MA,0.3614,True
+Booba: Food Puzzle,TV-Y,TV-Y,0.5563,True
+Michael Lost and Found,TV-PG,TV-PG,0.4163,True
+Arjun: The Warrior Prince,TV-14,TV-14,0.5285,True
+Team Foxcatcher,TV-MA,TV-MA,0.3566,True
+4th Republic,TV-MA,TV-MA,0.6219,True
+America's Book of Secrets,TV-14,TV-PG,0.5404,False
+Mauli,TV-14,TV-14,0.6594,True
+The Confession Tapes,TV-MA,TV-MA,0.9106,True
+Little Singham Bandarpur Mein Hu Ha Hu,TV-Y7,TV-Y7,0.3623,True
+Rubi,TV-PG,TV-14,0.5702,False
+Warda,TV-14,TV-14,0.336,True
+My Travel Buddy,TV-MA,TV-14,0.4779,False
+The Devil Next Door,TV-MA,TV-MA,0.8458,True
+The Suit,TV-14,TV-14,0.5146,True
+World Famous Lover,TV-MA,TV-MA,0.5004,True
+The Naked Director,TV-MA,TV-MA,0.6567,True
+Runaway Bride,PG,PG-13,0.6005,False
+Shikara,TV-14,TV-14,0.4938,True
+Sakhi,TV-PG,TV-14,0.572,False
+Behind the Curtain: Todrick Hall,TV-MA,TV-MA,0.3791,True
+Little Singham Future mein Satakli,TV-Y7,TV-Y7,0.5613,True
+Oasis: Supersonic,R,R,0.3035,True
+Resurface,TV-MA,TV-14,0.4173,False
+Bittersweet,TV-MA,TV-14,0.6955,False
+Sanitation Day,TV-14,TV-MA,0.7755,False
+Roxanne Roxanne,TV-MA,TV-MA,0.3248,True
+Super Monsters: The New Class,TV-Y,TV-Y,0.9553,True
+The Bonfire of Destiny,TV-MA,TV-MA,0.6462,True
+Tribes of Europa,TV-MA,TV-MA,0.6331,True
+Churchill’s Secret Agents: The New Recruits,TV-MA,TV-PG,0.6425,False
+The Beat,TV-MA,TV-14,0.6293,False
+G.O.R.A,TV-MA,TV-14,0.4793,False
+The Lies Within,TV-14,TV-MA,0.4749,False
+Chris Brown: Welcome to My Life,TV-MA,TV-MA,0.4453,True
+Dead Kids,TV-MA,TV-MA,0.5477,True
+Sky Tour: The Movie,TV-G,TV-MA,0.4255,False
+Kaviyude Osyath,TV-14,TV-14,0.6358,True
+Ije: The Journey,TV-MA,PG-13,0.2517,False
+Been So Long,TV-MA,TV-MA,0.4167,True
+Under The Skin,R,R,0.3198,True
+MONKART,TV-Y7,TV-Y7,0.4861,True
+Guy Martin: Last Flight of the Vulcan Bomber,TV-G,TV-PG,0.2701,False
+Kevyn Aucoin: Beauty & the Beast in Me,TV-MA,TV-MA,0.3,True
+Even the Rain,TV-MA,TV-MA,0.483,True
+Love Jones,R,R,0.707,True
+Adore,R,TV-MA,0.311,False
+Bleed for This,R,PG-13,0.4179,False
+Witches: A Century of Murder,TV-14,TV-14,0.4106,True
+Orbiter 9,TV-14,TV-MA,0.8053,False
+Amrapali,TV-PG,TV-14,0.4184,False
+St. Agatha,TV-MA,TV-MA,0.5485,True
+De Film van Dylan Haegens,TV-PG,TV-MA,0.5956,False
+Leah Remini: Scientology and the Aftermath,TV-14,TV-MA,0.4145,False
+Growing Up Coy,TV-PG,TV-PG,0.2613,True
+Maria Bamford: Old Baby,TV-MA,TV-MA,0.9339,True
+Surviving R. Kelly,TV-MA,TV-MA,0.811,True
+How High 2,TV-MA,PG-13,0.3351,False
+Blue Streak,PG-13,PG-13,0.4254,True
+Chhota Bheem: Master of Shaolin,TV-Y7,TV-Y7,0.8394,True
+Striptease,R,PG-13,0.5637,False
+More to Say,TV-14,TV-MA,0.6725,False
+Killer Women with Piers Morgan,TV-MA,TV-MA,0.4255,True
+Daddy Day Care,PG,PG,0.9226,True
+#realityhigh,TV-14,PG-13,0.3269,False
+Billy Graham: An Extraordinary Journey,TV-PG,TV-MA,0.3236,False
+Baby,TV-MA,TV-MA,0.7395,True
+Formula 1: Drive to Survive,TV-MA,TV-MA,0.3272,True
+What If?,TV-14,TV-14,0.6824,True
+The Womanizer,TV-MA,TV-PG,0.4395,False
+Christmas Break-In,TV-PG,PG,0.5044,False
+Carnaval,TV-MA,TV-MA,0.454,True
+The Bachelorette,TV-14,TV-14,0.6503,True
+One Day,TV-PG,TV-14,0.6418,False
+Loving You,TV-14,TV-14,0.4539,True
+Dawn of the Croods,TV-Y7,TV-Y,0.6434,False
+Sat Shri Akaal England,TV-14,TV-14,0.5055,True
+Glitter Force,TV-Y7,TV-Y7,0.7251,True
+30 Days of Luxury,TV-14,TV-14,0.5977,True
+Jacob's Ladder,R,TV-14,0.4798,False
+Lalbaug Parel: Zali Mumbai Sonyachi,TV-MA,TV-14,0.7185,False
+Ho Mann Jahaan,TV-PG,TV-14,0.5415,False
+Anger Management,PG-13,PG-13,0.4561,True
+Big Time Movie,TV-PG,TV-Y,0.3339,False
+Santa Claws,TV-PG,PG,0.4071,False
+"Crack: Cocaine, Corruption & Conspiracy",TV-MA,TV-14,0.3941,False
+Stretch Armstrong & the Flex Fighters,TV-Y7,TV-Y7,0.569,True
+The Hateful Eight: Extended Version,R,TV-14,0.3799,False
+El Dragón: Return of a Warrior,TV-MA,TV-MA,0.989,True
+Lawless,R,PG-13,0.5731,False
+Nurse Jackie,TV-MA,TV-14,0.4841,False
+Héroes,TV-MA,TV-14,0.4328,False
+Voice,TV-14,TV-MA,0.5763,False
+Space Force,TV-MA,TV-MA,0.8536,True
+Anjelah Johnson: Not Fancy,TV-14,TV-MA,0.8907,False
+Trotro,TV-Y,TV-Y7,0.7043,False
+The Student Cop,TV-14,TV-14,0.6772,True
+Brian Regan: On the Rocks,TV-G,TV-MA,0.5016,False
+Tiffany Haddish: Black Mitzvah,TV-MA,TV-MA,0.9103,True
+Verónica,TV-MA,TV-MA,0.5929,True
+Eric Andre: Legalize Everything,TV-MA,TV-MA,0.8419,True
+Final Account,PG-13,TV-14,0.2969,False
+Kygo: Live at the Hollywood Bowl,TV-MA,TV-MA,0.4197,True
+Bruno and Boots: Go Jump in the Pool,TV-PG,PG,0.313,False
+Slasher,TV-MA,TV-MA,0.6023,True
+Trailer Park Boys: Say Goodnight to the Bad Guys,TV-MA,TV-MA,0.3326,True
+One Lagos Night,TV-14,TV-MA,0.596,False
+Mike Epps: Only One Mike,TV-MA,TV-MA,0.9119,True
+Searching for Sugar Man,PG-13,TV-MA,0.412,False
+13 Cameras,NR,TV-MA,0.3567,False
+The Break-Up,PG-13,PG-13,0.5777,True
+Rab Se Sohna Isshq,TV-14,TV-14,0.6454,True
+The Fix,TV-MA,TV-PG,0.529,False
+Tottaa Pataaka Item Maal,TV-MA,TV-MA,0.5099,True
+Top 10 Secrets and Mysteries,TV-14,TV-PG,0.6862,False
+I Am Jane Doe,TV-14,TV-PG,0.3578,False
+The American,R,PG-13,0.4872,False
+Unit 42,TV-MA,TV-MA,0.684,True
+Balto 2: Wolf Quest,G,G,0.8463,True
+Singapore,TV-PG,TV-PG,0.5545,True
+M8 - When Death Rescues Life,TV-MA,TV-MA,0.3512,True
+Quiet Victory: The Charlie Wedemeyer Story,TV-PG,TV-PG,0.4555,True
+Wish Dragon,PG,TV-Y7,0.4436,False
+The Discovery,TV-MA,TV-MA,0.5186,True
+Kodachrome,TV-MA,TV-MA,0.3509,True
+Legacies,TV-14,TV-MA,0.3995,False
+The Hatred,R,TV-MA,0.3851,False
+Stop at Nothing: The Lance Armstrong Story,NR,TV-PG,0.295,False
+The Heartbreak Club,TV-14,TV-14,0.5339,True
+Million Yen Women,TV-MA,TV-MA,0.6304,True
+Once a Gangster,TV-MA,TV-MA,0.3409,True
+Man in Love,TV-MA,TV-14,0.4444,False
+Jagga Jasoos,TV-14,TV-14,0.7216,True
+Sweetheart,PG-13,TV-MA,0.4215,False
+Prince Jai Aur Dumdaar Viru,TV-Y,TV-Y7,0.4564,False
+Bazaar,TV-14,TV-14,0.429,True
+Captive,TV-MA,TV-14,0.4573,False
+Freedom at Midnight,TV-MA,TV-14,0.3088,False
+Aziza,TV-PG,TV-MA,0.3731,False
+Raja Rasoi Aur Anya Kahaniyan,TV-G,TV-PG,0.3992,False
+Swearnet Live,TV-MA,TV-14,0.3085,False
+Get the Grift,TV-MA,TV-MA,0.6549,True
+Steve Jobs,R,R,0.6134,True
+Velvet Buzzsaw,R,R,0.4071,True
+Ek Ladki Ko Dekha Toh Aisa Laga,TV-14,TV-14,0.4858,True
+Albion: The Enchanted Stallion,TV-PG,PG,0.3656,False
+Stuart Little,PG,PG,0.6172,True
+HERO MASK,TV-14,TV-MA,0.7941,False
+VS.,TV-MA,R,0.343,False
+Summer of '92,TV-MA,TV-MA,0.5619,True
+Are You The One,TV-14,TV-14,0.3773,True
+"Sí, Mi Amor",TV-MA,TV-14,0.4148,False
+The Order,TV-MA,TV-MA,0.8389,True
+Virunga,TV-MA,TV-MA,0.3499,True
+"Norm Macdonald: Hitler's Dog, Gossip & Trickery",TV-MA,TV-MA,0.6844,True
+Ani... Dr. Kashinath Ghanekar,TV-14,TV-14,0.5448,True
+The Outsiders,TV-MA,TV-14,0.4982,False
+The Eagle of El-Se'eed,TV-14,TV-MA,0.8445,False
+Road To High & Low,TV-MA,TV-MA,0.3295,True
+Good Girls,TV-MA,TV-MA,0.9038,True
+Collateral Beauty,PG-13,R,0.5472,False
+Lakshya,TV-PG,TV-14,0.6215,False
+Kaçak,TV-14,TV-MA,0.4473,False
+Drug Lords,TV-MA,TV-MA,0.79,True
+The Fluffy Movie,PG-13,R,0.5836,False
+Memory Games,TV-14,TV-MA,0.4307,False
+Sparking Joy,TV-PG,TV-PG,0.64,True
+Living with Yourself,TV-MA,TV-MA,0.6258,True
+The Mortified Guide,TV-MA,TV-MA,0.5441,True
+Trailer Park Boys: Out of the Park: USA,TV-MA,TV-14,0.4789,False
+Just Love,TV-MA,TV-MA,0.354,True
+Filinta,TV-14,TV-14,0.5575,True
+Door Ke Darshan,TV-14,TV-14,0.5772,True
+The Golden Years with Javed Akhtar,TV-G,TV-PG,0.5381,False
+Devil's Gate,TV-MA,PG-13,0.5043,False
+Potato Potahto,TV-MA,TV-MA,0.4429,True
+BNA,TV-14,TV-14,0.5031,True
+TUNA GIRL,TV-PG,TV-MA,0.4712,False
+Mighty Little Bheem,TV-Y,TV-Y7,0.567,False
+Dragonkala Ka Rahasya,TV-Y,TV-Y7,0.5838,False
+Hunt for the Wilderpeople,PG-13,R,0.4122,False
+Apaharan,TV-14,TV-14,0.3231,True
+Undercover Law,TV-MA,TV-MA,0.9184,True
+Kiss & Cry,TV-MA,TV-MA,0.609,True
+Cocaine Coast,TV-MA,TV-MA,0.9864,True
+Mr. Woodcock,PG-13,PG-13,0.6356,True
+GODZILLA The Planet Eater,TV-PG,TV-MA,0.3484,False
+Blue Planet II,TV-G,TV-PG,0.511,False
+Skyline,PG-13,PG-13,0.6005,True
+Black Spot,TV-MA,TV-MA,0.9441,True
+Colin Quinn: Unconstitutional,TV-MA,TV-MA,0.691,True
+Antoine Griezmann: The Making of a Legend,TV-PG,TV-G,0.3335,False
+Nowhere Man,TV-MA,TV-MA,0.7985,True
+Running Shaadi,TV-14,TV-14,0.5458,True
+Savage Raghda,TV-MA,TV-14,0.5255,False
+Freaks – You're One of Us,TV-MA,TV-MA,0.6621,True
+Queen Sono,TV-MA,TV-MA,0.7182,True
+Gone for Good,TV-MA,TV-MA,0.9472,True
+Luciano Mellera: Infantiloide,TV-14,TV-MA,0.9793,False
+Zak Storm,TV-Y7,TV-Y,0.6211,False
+Welcome to New York,R,R,0.4312,True
+Green Eggs and Ham,TV-Y7,TV-Y7,0.6258,True
+"Girl, Boy, Bakla, Tomboy",TV-14,TV-14,0.4991,True
+De Palma,R,TV-PG,0.287,False
+Would You Rather,TV-MA,R,0.6534,False
+The Rainmaker,PG-13,R,0.8309,False
+Jesus: Countdown to Calvary,TV-14,TV-PG,0.4778,False
+FINAL FANTASY XIV Dad of Light,TV-PG,TV-PG,0.3946,True
+Just In Time,TV-G,TV-MA,0.6117,False
+Mr. Roosevelt,TV-MA,PG-13,0.421,False
+October Faction,TV-MA,TV-MA,0.6968,True
+The Little Vampire,TV-G,TV-Y7,0.3621,False
+The Giant,TV-14,TV-MA,0.7061,False
+The Degenerates,TV-MA,TV-MA,0.5074,True
+Elles étaient en guerre (1914-1918),TV-14,TV-MA,0.3014,False
+The Alcàsser Murders,TV-MA,TV-MA,0.8786,True
+Vampires,TV-MA,TV-MA,0.8508,True
+High Seas,TV-MA,TV-MA,0.9877,True
+Flower Girl,TV-PG,TV-14,0.4243,False
+The Other Side of the Wind,R,R,0.3621,True
+Why Do Fools Fall in Love,R,PG-13,0.4906,False
+Open Season,PG,PG,0.8083,True
+Age of Samurai: Battle for Japan,TV-MA,TV-MA,0.3586,True
+Kill the Messenger,R,R,0.5505,True
+Man to Man,TV-14,TV-MA,0.4759,False
+The Blue Umbrella,TV-PG,PG,0.329,False
+Dancing Quietly,TV-MA,TV-MA,0.3725,True
+La Piloto,TV-MA,TV-MA,0.9129,True
+Deadcon,TV-14,TV-MA,0.3671,False
+Charlie's Angels: Full Throttle,PG-13,PG-13,0.5796,True
+MILF,TV-MA,TV-MA,0.5266,True
+The Master,R,R,0.6471,True
+The Arbitration,TV-MA,TV-MA,0.3768,True
+Xtreme,TV-MA,TV-MA,0.6493,True
+The Perfection,TV-MA,TV-MA,0.3353,True
+Safe,TV-MA,TV-MA,0.7898,True
+Hart of Dixie,TV-PG,TV-14,0.4613,False
+Invisible Essence: The Little Prince,TV-PG,TV-MA,0.3832,False
+My Little Pony Friendship Is Magic: Best Gift Ever,TV-Y,TV-Y,0.8546,True
+Shutter,TV-MA,TV-MA,0.4853,True
+Barbie Big City Big Dreams,TV-Y,TV-Y,0.3675,True
+Black or White,PG-13,R,0.5841,False
+Splash and Bubbles,TV-Y,TV-Y7,0.4985,False
+Whisky,TV-MA,TV-MA,0.2417,True
+Naga The Eternal Yogi,TV-PG,TV-MA,0.2704,False
+Tees Maar Khan,TV-PG,TV-14,0.7245,False
+Marked,TV-PG,TV-G,0.5291,False
+Westside vs. the World,TV-MA,TV-MA,0.3822,True
+Show Me the Money,TV-14,TV-14,0.4407,True
+Merry Men: The Real Yoruba Demons,TV-MA,TV-14,0.4365,False
+Origins Collection,TV-PG,TV-14,0.3643,False
+K-on! the movie,TV-PG,PG-13,0.3549,False
+Quarantine Tales,TV-MA,TV-MA,0.6506,True
+The Unknown Girl,TV-MA,TV-MA,0.4706,True
+Mighty Little Bheem: Festival of Colors,TV-Y,TV-Y7,0.4004,False
+Can't Help Falling in Love,TV-14,TV-MA,0.6058,False
+The Late Bloomer,R,R,0.4924,True
+Company of Heroes,R,R,0.7308,True
+Love for Ten: Generation of Youth,TV-14,TV-14,0.6634,True
+InuYasha the Movie 4: Fire on the Mystic Island,TV-PG,TV-PG,0.7467,True
+Mandobasar Galpo,TV-14,TV-14,0.3997,True
+Bleach the Movie: Hell Verse,TV-14,TV-PG,0.3304,False
+Penny Dreadful,TV-MA,TV-MA,0.453,True
+Miss Hokusai,PG-13,TV-MA,0.3203,False
+In My Country,TV-MA,TV-14,0.6573,False
+Amend: The Fight for America,TV-MA,TV-14,0.4596,False
+Stone Age,TV-Y7,TV-Y7,0.5283,True
+The Water Man,PG,TV-PG,0.3273,False
+The Women and the Murderer,TV-14,TV-MA,0.432,False
+Pandigai,TV-MA,TV-14,0.5118,False
+Power Rangers Super Samurai: Trickster Treat,TV-Y7,TV-Y7,0.7386,True
+El Viaje: Márama y Rombai,TV-PG,TV-G,0.2482,False
+The Pirates of Somalia,R,R,0.4015,True
+DreamWorks Shrek's Swamp Stories,TV-PG,TV-G,0.3488,False
+Hera Pheri,TV-14,TV-14,0.5283,True
+Chhota Bheem: Dus Pe Dus,TV-Y7,TV-Y7,0.684,True
+Friend Request,R,TV-MA,0.4766,False
+Pope Francis: A Man of His Word,PG,TV-14,0.4216,False
+Rugrats in Paris: The Movie,G,G,0.5452,True
+The End,TV-MA,TV-14,0.5143,False
+Lucknow Central,TV-14,TV-14,0.4905,True
+Soul Eater,TV-14,TV-14,0.6403,True
+Who Killed Sara?,TV-MA,TV-MA,0.9827,True
+Sky Ladder: The Art of Cai Guo-Qiang,TV-MA,TV-MA,0.4006,True
+Solo,TV-MA,TV-MA,0.5979,True
+School Daze,R,R,0.5461,True
+Welcome to Willits,TV-MA,TV-MA,0.5775,True
+Chasing the Dragon,TV-MA,TV-MA,0.4808,True
+El Clon,TV-14,TV-14,0.5775,True
+Charlie's Colorforms City,TV-Y,TV-Y,0.5469,True
+The Mystic River,TV-14,TV-14,0.5388,True
+Power Rangers S.P.D.,TV-Y7,TV-Y7,0.9565,True
+Kitten Rescuers,TV-14,TV-PG,0.4307,False
+My Birthday Song,TV-14,TV-MA,0.4965,False
+Searching for Bobby Fischer,PG,PG,0.7289,True
+ReMastered: Devil at the Crossroads,TV-14,TV-PG,0.4486,False
+Abhinetri,TV-14,TV-14,0.6116,True
+Hope Springs Eternal,PG,TV-MA,0.5398,False
+Bullet Head,R,TV-MA,0.5981,False
+Players,TV-14,TV-14,0.7607,True
+#FriendButMarried,TV-G,TV-14,0.6059,False
+Marvel's Luke Cage,TV-MA,TV-MA,0.9002,True
+The Witcher: Nightmare of the Wolf,TV-MA,R,0.3902,False
+Room for Rent,TV-MA,R,0.3811,False
+Thambi,TV-14,TV-14,0.716,True
+Gabriel lglesias: I’m Sorry For What I Said When I Was Hungry,TV-14,TV-MA,0.5979,False
+Bad Guys,TV-MA,TV-14,0.5302,False
+Capitani,TV-MA,TV-MA,0.8869,True
+Frozen River,R,R,0.7281,True
+Harlem Globetrotters: The Team That Changed the World,TV-14,TV-MA,0.2836,False
+El Camino: A Breaking Bad Movie,TV-MA,R,0.6963,False
+Flipped,PG,PG-13,0.514,False
+The Week Of,TV-14,PG-13,0.3775,False
+Race 2,TV-14,TV-14,0.8553,True
+Atypical,TV-14,TV-14,0.5943,True
+Baby Ballroom,TV-MA,TV-PG,0.5999,False
+Arctic Heart,TV-14,TV-MA,0.5898,False
+American Murder: The Family Next Door,TV-MA,TV-G,0.242,False
+Pukar,TV-14,TV-14,0.5173,True
+Fauda,TV-MA,TV-MA,0.895,True
+Painted Faces,TV-PG,TV-14,0.4138,False
+Europe's Most Dangerous Man: Otto Skorzeny in Spain,TV-MA,TV-G,0.3987,False
+Christmas With A View,TV-PG,TV-MA,0.3202,False
+For Colored Girls,R,PG-13,0.8413,False
+Silent,TV-Y,TV-Y7,0.4587,False
+Hitch,PG-13,PG-13,0.837,True
+Free Willy,PG,PG,0.7755,True
+Cracked Up: The Darrell Hammond Story,TV-MA,TV-MA,0.5019,True
+Namastey London,TV-14,TV-14,0.7239,True
+Buried by the Bernards,TV-14,TV-PG,0.4989,False
+A Kid from Coney Island,TV-MA,TV-MA,0.4031,True
+Through My Father's Eyes: The Ronda Rousey Story,R,TV-MA,0.4506,False
+Dance Academy: The Comeback,TV-PG,TV-MA,0.6204,False
+A.X.L.,PG,PG,0.3301,True
+Ridley Jones,TV-Y,TV-Y,0.4985,True
+Indoo Ki Jawani,TV-14,TV-14,0.5797,True
+The Smart Money Woman,TV-MA,TV-14,0.5244,False
+The Magic School Bus,TV-Y,TV-Y7,0.6637,False
+Never Back Down,PG-13,PG-13,0.4714,True
+Ave Maryam,TV-PG,TV-PG,0.4075,True
+The Irregulars,TV-14,TV-MA,0.8455,False
+Mi amigo Alexis,TV-PG,TV-G,0.3405,False
+Operation Finale,PG-13,R,0.604,False
+The Bride of Habaek,TV-14,TV-MA,0.6472,False
+Rust Valley Restorers,TV-14,TV-14,0.3254,True
+Awake,TV-MA,R,0.5667,False
+The Irish Mob,TV-MA,TV-14,0.4067,False
+All In My Family,TV-14,TV-PG,0.622,False
+Hunter in the Blue Side of Manchester,TV-MA,TV-MA,0.2989,True
+Slay,TV-MA,TV-14,0.3643,False
+"Lady, la vendedora de rosas",TV-14,TV-MA,0.5758,False
+Dhia Sofea,TV-14,TV-14,0.6498,True
+Pretville,TV-PG,TV-14,0.3601,False
+Memories of the Alhambra,TV-MA,TV-MA,0.5724,True
+Aagey Se Right,TV-14,TV-14,0.8205,True
+Sweet Magnolias,TV-14,TV-MA,0.7212,False
+Being Mary Jane: The Series,TV-14,TV-14,0.4447,True
+Outside In,TV-MA,R,0.5193,False
+Gomorrah,TV-MA,TV-MA,0.5173,True
+Blow,R,R,0.7153,True
+The Millions,TV-MA,TV-14,0.4977,False
+DreamWorks How to Train Your Dragon Legends,TV-PG,TV-Y7,0.6073,False
+The Short Game,PG,TV-G,0.2417,False
+Palio,TV-14,TV-MA,0.4241,False
+Bombay,TV-14,TV-14,0.7326,True
+Case 39,R,PG-13,0.5235,False
+Naan Sigappu Manithan,TV-14,TV-14,0.9267,True
+Deadline: Sirf 24 Ghante,TV-14,TV-14,0.3136,True
+Santana,TV-MA,TV-MA,0.523,True
+"It's Okay, Buddy",TV-14,TV-14,0.3583,True
+Cat on a Hot Tin Roof,NR,G,0.4841,False
+Bob's Broken Sleigh,TV-G,TV-Y,0.4392,False
+In Laws,TV-PG,TV-14,0.5043,False
+All Light Will End,TV-MA,TV-14,0.4641,False
+Mary Portas: Secret Shopper,TV-14,TV-PG,0.4049,False
+Green Lantern,PG-13,PG-13,0.8449,True
+Goyo: The Boy General,TV-MA,TV-MA,0.5497,True
+School of Rock,PG-13,R,0.4583,False
+The Hockey Girls,TV-MA,TV-MA,0.8952,True
+The Guest,TV-14,TV-MA,0.4613,False
+Born Racer,R,TV-MA,0.3742,False
+Young Adult,R,R,0.5409,True
+Sensitive Skin,TV-MA,TV-PG,0.3506,False
+The Last Czars,TV-MA,TV-MA,0.7135,True
+Schumacher,TV-14,TV-14,0.4142,True
+Monty Python's Personal Best,TV-MA,TV-14,0.4384,False
+Code Name: The Cleaner,PG-13,PG-13,0.5667,True
+In Search of Fellini,R,R,0.6161,True
+Gad Elmaleh: American Dream,TV-14,TV-MA,0.6556,False
+What Dreams May Come,PG-13,PG-13,0.5952,True
+The Resistance Banker,TV-MA,TV-MA,0.5665,True
+Spice Up,TV-14,TV-14,0.621,True
+High & Low The Worst,TV-MA,TV-MA,0.5121,True
+Danny Says,TV-MA,TV-MA,0.2854,True
+Beyblade Burst Turbo,TV-Y7,TV-Y7,0.652,True
+What Happened to Mr. Cha?,TV-MA,TV-MA,0.6117,True
+Superlopez,TV-MA,TV-MA,0.685,True
+That '70s Show,TV-14,TV-14,0.4997,True
+Irada Pakka,TV-14,TV-14,0.7206,True
+Nibunan,TV-14,TV-14,0.736,True
+My First First Love,TV-14,TV-14,0.6819,True
+Mercy,TV-MA,TV-MA,0.6175,True
+Rebel Without a Cause,PG-13,G,0.4596,False
+Mexico Diseña,TV-PG,TV-PG,0.3014,True
+Five Came Back,TV-MA,TV-MA,0.4216,True
+The 4400,TV-14,TV-14,0.5068,True
+Prince of Peoria: A Christmas Moose Miracle,TV-G,TV-Y,0.3363,False
+Pioneers of African-American Cinema,TV-14,TV-14,0.3368,True
+Charming,TV-Y7,TV-Y7,0.5005,True
+La Coppia dei Campioni,TV-MA,TV-MA,0.5573,True
+Bombay Talkies,TV-MA,TV-14,0.5449,False
+Rodney King,TV-MA,TV-MA,0.4928,True
+Alakada Reloaded,TV-MA,TV-14,0.4076,False
+Girls und Panzer der Film,TV-MA,TV-14,0.3703,False
+Sakho & Mangane,TV-MA,TV-MA,0.9117,True
+Love Cheque Charge,TV-14,TV-14,0.6238,True
+Nacho Libre,PG,PG-13,0.7196,False
+Talaash,TV-14,TV-14,0.6907,True
+Seth Rogen's Hilarity for Charity,TV-MA,TV-MA,0.775,True
+Democrats,NR,TV-14,0.2487,False
+Swades,TV-PG,TV-14,0.4944,False
+Dostana,TV-14,TV-14,0.7307,True
+Half Girlfriend,TV-14,TV-14,0.61,True
+Someone Great,R,TV-14,0.5081,False
+Teenage Mutant Ninja Turtles II: The Secret of the Ooze,PG,PG,0.7397,True
+Niyazi Gül Dörtnala,TV-MA,TV-MA,0.6943,True
+Anjaan: Special Crimes Unit,TV-14,TV-MA,0.6474,False
+DreamWorks Kung Fu Panda Awesome Secrets,TV-PG,TV-Y7,0.3299,False
+Men in Black,PG-13,PG-13,0.5511,True
+African America,TV-MA,TV-MA,0.5173,True
+The Reliant,PG-13,PG,0.2801,False
+Jezebel,TV-MA,TV-MA,0.4161,True
+Tunisian Victory,TV-14,TV-PG,0.4307,False
+Sex Drive,R,PG-13,0.6538,False
+The Women's Balcony,TV-PG,TV-MA,0.328,False
+Gilmore Girls,TV-14,TV-14,0.4962,True
+Rebecca,PG-13,R,0.3648,False
+My Week with Marilyn,R,PG-13,0.4028,False
+Cyborg 009 VS Devilman,TV-MA,TV-14,0.5934,False
+La Viuda Negra,TV-14,TV-MA,0.6653,False
+A Dangerous Woman,R,PG-13,0.4393,False
+The Day of the Lord,TV-MA,TV-MA,0.6883,True
+Too Hot to Handle,TV-MA,TV-MA,0.3212,True
+Suits,TV-MA,TV-14,0.5015,False
+Zumbo's Just Desserts,TV-PG,TV-14,0.4395,False
+Ingobernable,TV-MA,TV-MA,0.9658,True
+Lift Like a Girl,TV-PG,TV-14,0.5151,False
+Masha's Tales,TV-Y,TV-Y7,0.5559,False
+Hell on Wheels,TV-14,TV-MA,0.4971,False
+Lolita,R,PG-13,0.3154,False
+Malibu Rescue: The Next Wave,TV-G,TV-Y,0.3649,False
+Black Crows,TV-14,TV-MA,0.622,False
+Altered Carbon,TV-MA,TV-MA,0.9075,True
+The Professor and the Madman,TV-14,R,0.5974,False
+Cut Throat City,R,R,0.5525,True
+My Little Pony Equestria Girls: Friendship Games,TV-Y,TV-Y,0.2864,True
+AlphaGo,TV-G,TV-PG,0.3342,False
+Ajaibnya Cinta,TV-PG,TV-PG,0.4662,True
+Teshan,TV-PG,TV-PG,0.4732,True
+Lagaan,PG,TV-14,0.5675,False
+Don Verdean,PG-13,R,0.6819,False
+Say I Do,TV-14,TV-MA,0.3318,False
+Harvey Street Kids,TV-Y7,TV-Y,0.3627,False
+Marriage Palace,TV-14,TV-14,0.6161,True
+Case Closed,TV-14,TV-MA,0.4365,False
+Unruly Friends,TV-14,TV-14,0.5826,True
+Becoming Champions,TV-G,TV-MA,0.4197,False
+Phobia 2,TV-MA,TV-MA,0.4105,True
+Rose Island,TV-14,TV-MA,0.4727,False
+Anon,TV-MA,TV-MA,0.4585,True
+Ramayan,TV-14,TV-14,0.5931,True
+Lucky: No Time for Love,TV-14,TV-14,0.4765,True
+"ChuChu TV Kids Songs, Learning Videos & Bedtime Stories",TV-Y,TV-Y7,0.503,False
+Dick Johnson Is Dead,PG-13,TV-MA,0.273,False
+Fantastica,TV-PG,TV-MA,0.4209,False
+Wanderlust,TV-MA,TV-MA,0.6973,True
+Headspace: Unwind Your Mind,TV-G,TV-14,0.2279,False
+Once in a Lifetime Sessions with George Ezra,TV-MA,TV-MA,0.4075,True
+Adel Karam: Live from Beirut,TV-MA,TV-MA,0.7546,True
+Into the Forest,R,TV-MA,0.2885,False
+Disclosure,TV-MA,R,0.2272,False
+Juman,TV-PG,TV-14,0.6254,False
+Den of Thieves,R,R,0.8355,True
+The Drug King,TV-MA,TV-MA,0.7383,True
+Helios,TV-14,TV-MA,0.3715,False
+The Humanity Bureau,R,R,0.484,True
+Japan Sinks: 2020,TV-MA,TV-14,0.4996,False
+Mars,TV-PG,TV-MA,0.3652,False
+America: The Motion Picture,TV-MA,R,0.401,False
+Republic of Doyle,TV-14,TV-MA,0.4602,False
+Backtrack,R,R,0.5242,True
+Lady Bloodfight,R,R,0.5074,True
+Across the Universe,PG-13,PG-13,0.6266,True
+Kalek Shanab,TV-PG,TV-MA,0.4879,False
+Chatô: The King of Brazil,TV-MA,TV-MA,0.3857,True
+Katt Williams: Live,NR,R,0.3751,False
+Gnome Alone,PG,PG,0.3303,True
+Tango With Me,TV-14,TV-MA,0.4287,False
+Ghayal,TV-14,TV-14,0.6125,True
+Safe Haven,PG-13,PG-13,0.5663,True
+Saadey CM Saab,TV-PG,TV-14,0.5148,False
+Diamond Lover,TV-PG,TV-14,0.9027,False
+Born Strong,TV-MA,TV-MA,0.5336,True
+Iron Sky: The Coming Race,TV-MA,TV-MA,0.4186,True
+2012,PG-13,PG-13,0.7802,True
+Tiempos de guerra,TV-MA,TV-MA,0.4825,True
+Camarón Revolution,TV-14,TV-PG,0.4536,False
+Satyagraha,TV-14,TV-14,0.7786,True
+Terrace House: Boys & Girls in the City,TV-14,TV-14,0.3186,True
+The Kirlian Frequency,TV-14,TV-MA,0.6739,False
+A Boy Name Flora A,TV-MA,TV-MA,0.4059,True
+Vir Das: Outside In - The Lockdown Special,TV-MA,TV-MA,0.7803,True
+To All the Boys I’ve Loved Before,TV-14,TV-MA,0.3746,False
+Rukh,TV-MA,TV-MA,0.4025,True
+Fatima,PG-13,R,0.349,False
+Moon,R,R,0.4366,True
+Sarvam Thaala Mayam (Telugu Version),TV-14,TV-14,0.6986,True
+Golden Time,TV-Y,TV-PG,0.359,False
+Another Life,TV-MA,TV-MA,0.7054,True
+The Perfect Picture: Ten Years Later,TV-MA,TV-MA,0.4761,True
+Mau Nieto: Viviendo sobrio… desde el bar,TV-MA,TV-MA,0.9028,True
+Kicko & Super Speedo,TV-Y7,TV-Y7,0.6062,True
+Goldstone,R,R,0.4376,True
+Beirut Oh Beirut,TV-14,TV-MA,0.3241,False
+28 Days,PG-13,PG-13,0.4485,True
+Mad Men,TV-14,TV-14,0.4227,True
+Blackway,PG-13,R,0.4862,False
+26 Years,TV-MA,TV-14,0.3253,False
+Shuddhi,TV-14,TV-14,0.4523,True
+The Casketeers,TV-14,TV-MA,0.6348,False
+A Stoning in Fulham County,TV-14,TV-PG,0.5098,False
+Oh No! It's an Alien Invasion,TV-Y7-FV,TV-Y7,0.7304,False
+The Trials of Gabriel Fernandez,TV-MA,TV-MA,0.9798,True
+Spy Kids,PG,PG,0.851,True
+Power Paandi,TV-MA,TV-14,0.4612,False
+Indiana Jones and the Last Crusade,PG-13,PG,0.7906,False
+Killing Them Softly,R,PG-13,0.5064,False
+His House,TV-14,R,0.5263,False
+Eyes of a Thief,TV-14,TV-MA,0.3959,False
+Love Station,TV-14,TV-14,0.6481,True
+Da Kath & Kim Code,TV-PG,R,0.253,False
+Hasee Toh Phasee,TV-14,TV-14,0.7141,True
+"Hello, My Twenties!",TV-MA,TV-14,0.4946,False
+Chashme Baddoor,TV-14,TV-14,0.5986,True
+Naughty Jatts,TV-PG,TV-PG,0.6035,True
+Trevor Noah: Son of Patricia,TV-MA,TV-MA,0.9192,True
+The Wedding Party 2: Destination Dubai,TV-14,TV-14,0.5941,True
+Don't Go Breaking My Heart 2,TV-14,TV-14,0.4463,True
+Being AP,TV-14,TV-MA,0.4407,False
+Tom Papa Live in New York City,TV-14,TV-MA,0.8602,False
+The Book of Henry,PG-13,R,0.4018,False
+Revenge of the Green Dragons,R,R,0.6778,True
+300 Miles to Heaven,TV-14,TV-MA,0.373,False
+Parasyte: The Maxim,TV-MA,TV-14,0.4714,False
+H2O: Mermaid Adventures,TV-Y7,TV-Y,0.5633,False
+Mobile Suit Gundam UC,TV-PG,TV-14,0.542,False
+Submission,TV-MA,R,0.5334,False
+Jeff Garlin: Our Man In Chicago,TV-MA,TV-MA,0.9027,True
+Jefe,TV-MA,TV-MA,0.8082,True
+Medium,TV-MA,TV-MA,0.3478,True
+Avengers Climate Conundrum,TV-Y7,TV-G,0.3365,False
+Super Monsters,TV-Y,TV-Y7,0.6752,False
+After the Raid,TV-PG,TV-PG,0.4401,True
+The Crimes That Bind,TV-14,TV-MA,0.7505,False
+#FriendButMarried 2,TV-G,TV-14,0.5749,False
+Graceful Friends,TV-MA,TV-14,0.571,False
+Futmalls.com,TV-14,TV-MA,0.7774,False
+Strawberry Shortcake: Berry Bitty Adventures,TV-Y,TV-Y,0.4678,True
+Omniscient,TV-MA,TV-MA,0.6023,True
+Suffragette,PG-13,R,0.4324,False
+Tumi or not Tumi,TV-MA,TV-MA,0.636,True
+The 10 Sins,TV-14,TV-14,0.6849,True
+Aaviri,TV-14,TV-MA,0.6069,False
+An American Tail: The Treasures of Manhattan Island,G,G,0.8817,True
+The Trigger Effect,R,R,0.5863,True
+For the Love of Benji,G,G,0.7151,True
+Naruto the Movie 2: Legend of the Stone of Gelel,TV-PG,TV-PG,0.7825,True
+Gie,TV-14,TV-14,0.3498,True
+18 Presents,TV-MA,TV-MA,0.8418,True
+Spitfire: The Plane that Saved the World,TV-14,TV-MA,0.34,False
+Rock On!!,TV-14,TV-14,0.7843,True
+"Rafał Banaś, Michał Leja Laugh out Loud",TV-MA,TV-MA,0.9304,True
+My Tattoo Addiction,TV-MA,TV-MA,0.296,True
+One Like It,TV-G,TV-MA,0.4316,False
+In the Cut,R,R,0.5608,True
+Haunters: The Art of the Scare,TV-MA,TV-MA,0.3445,True
+Ouran High School Host Club,TV-PG,TV-14,0.5048,False
+Mara,TV-MA,R,0.3887,False
+Safe House,R,R,0.6136,True
+21 Again,TV-MA,TV-PG,0.5061,False
+Daffedar,TV-14,TV-14,0.4892,True
+Street Food,TV-PG,TV-MA,0.6285,False
+The Good Cop,TV-14,TV-MA,0.8196,False
+Me and the Alien,TV-MA,TV-MA,0.4579,True
+No Time for Shame,TV-MA,TV-14,0.3306,False
+Marriage Story,R,R,0.4145,True
+Can’t Complain,TV-MA,TV-14,0.7577,False
+Black Earth Rising,TV-MA,TV-MA,0.6057,True
+Hidden Worlds,TV-14,TV-MA,0.8327,False
+Home Again,PG-13,PG-13,0.4459,True
+Yaara O Dildaara,TV-14,TV-14,0.539,True
+Adam: His Song Continues,TV-MA,TV-PG,0.5263,False
+Jojo's World,TV-14,TV-14,0.5345,True
+Gilmore Girls: A Year in the Life,TV-14,TV-MA,0.4352,False
+Citation,TV-MA,TV-MA,0.4992,True
+K.O.3an Guo,TV-14,TV-14,0.4991,True
+Arsenio Hall: Smart & Classy,TV-MA,TV-MA,0.9402,True
+Rugal,TV-MA,TV-MA,0.4954,True
+Lady Dynamite,TV-MA,TV-MA,0.4409,True
+A Patch of Fog,TV-MA,R,0.4164,False
+Insidious,PG-13,PG-13,0.5715,True
+Cinta Teruna Kimchi,TV-PG,TV-PG,0.6774,True
+Pieces of a Woman,R,R,0.5023,True
+Spider-Man 3,PG-13,PG-13,0.6854,True
+Jag älskar dig: En skilsmässokomedi,TV-MA,TV-MA,0.4747,True
+My Daddy is in Heaven,TV-14,PG-13,0.2453,False
+Amit Tandon: Family Tandoncies,TV-14,TV-MA,0.6607,False
+Candyflip,TV-MA,TV-14,0.3831,False
+Mighty Little Bheem: Diwali,TV-Y,TV-Y7,0.6494,False
+Neon Genesis Evangelion,TV-MA,TV-Y7,0.3207,False
+Last Summer,TV-MA,TV-14,0.4116,False
+Peter Rabbit,PG,PG,0.6181,True
+Lavell Crawford: Can a Brother Get Some Love?,TV-MA,TV-14,0.2673,False
+The Love Affair,TV-MA,TV-14,0.5336,False
+Lingua Franca,TV-MA,TV-MA,0.318,True
+Candy Online,TV-MA,TV-MA,0.4291,True
+706,TV-14,TV-14,0.5121,True
+The Toys That Made Us,TV-14,TV-MA,0.4046,False
+Jem and the Holograms,PG,PG,0.7774,True
+Señora Acero,TV-MA,TV-MA,0.9613,True
+Teen Patti,TV-PG,TV-14,0.6297,False
+Limitless,TV-PG,TV-G,0.3127,False
+Autohead,TV-MA,TV-MA,0.4323,True
+Camera Store,TV-MA,TV-MA,0.3932,True
+​Maj Rati ​​Keteki,TV-14,TV-14,0.6259,True
+A Princess for Christmas,TV-PG,PG,0.5697,False
+Sleepover,PG,PG-13,0.6816,False
+Mohamed Hussein,TV-14,TV-14,0.5055,True
+Bitter Daisies,TV-MA,TV-MA,0.9295,True
+Immoral Tales,UR,TV-MA,0.3279,False
+Haapus,TV-14,TV-14,0.576,True
+3 Generations,PG-13,R,0.2885,False
+Wentworth,TV-MA,TV-MA,0.5288,True
+I Am Mother,TV-PG,TV-MA,0.4849,False
+Mundina Nildana,TV-MA,TV-14,0.5467,False
+The Chair,TV-MA,TV-MA,0.6306,True
+Fierce,TV-MA,TV-MA,0.5148,True
+She Made Me a Criminal,TV-14,TV-PG,0.4631,False
+Unbroken,TV-14,TV-14,0.4879,True
+From One Second to the Next,TV-14,TV-PG,0.4903,False
+The Sniffer,TV-MA,TV-MA,0.7694,True
+Newtown,NR,TV-MA,0.2932,False
+The Blind Christ,TV-MA,TV-MA,0.54,True
+Magnetic,TV-14,TV-MA,0.5043,False
+Family Business,TV-MA,TV-MA,0.8749,True
+A new Capitalism,TV-14,TV-MA,0.333,False
+Dragonheart: Battle for the Heartfire,PG-13,TV-MA,0.3065,False
+The Wedding Curse,TV-PG,TV-MA,0.2996,False
+El Chema,TV-MA,TV-MA,0.6501,True
+Interior Design Masters,TV-PG,TV-PG,0.4819,True
+Phir Se,TV-14,TV-14,0.5582,True
+Champions,TV-14,TV-14,0.4474,True
+Shtisel,TV-14,TV-MA,0.6927,False
+Morya,TV-14,TV-14,0.8083,True
+Olmo & the Seagull,TV-MA,TV-MA,0.3497,True
+Cake,TV-MA,TV-MA,0.4188,True
+Pahuyut Fighting Beat,TV-MA,TV-MA,0.402,True
+Toll Booth,TV-MA,TV-MA,0.384,True
+The Uncanny Counter,TV-14,TV-MA,0.6719,False
+The Machinist,R,R,0.5121,True
+Alex Fernández: The Best Comedian in the World,TV-MA,TV-MA,0.8426,True
+The Unsettling,TV-14,TV-14,0.418,True
+"Coronavirus, Explained",TV-PG,TV-14,0.4832,False
+Jeff Dunham: Arguing with Myself,TV-MA,TV-MA,0.6343,True
+Planet Hulk,TV-14,PG-13,0.623,False
+Biggie: I Got a Story to Tell,R,TV-MA,0.4403,False
+Live,TV-MA,TV-MA,0.5819,True
+Scandal in Sorrento,TV-PG,TV-14,0.248,False
+Chal Dhar Pakad,TV-14,TV-14,0.739,True
+Have You Seen the Listers?,TV-MA,TV-MA,0.3157,True
+Happy Old Year,TV-MA,TV-14,0.5286,False
+Shooter,TV-14,TV-MA,0.9163,False
+The Playbook,TV-MA,TV-PG,0.4798,False
+Music Teacher,TV-14,TV-MA,0.6485,False
+Gemini,TV-PG,R,0.2682,False
+"That Winter, the Wind Blows",TV-MA,TV-PG,0.4003,False
+The Little Mermaid,PG,TV-PG,0.2882,False
+Good Kids,R,NR,0.4348,False
+Highly Strung,TV-14,NR,0.2786,False
+The Queen's Gambit,TV-MA,TV-MA,0.5889,True
+Gori Tere Pyaar Mein,TV-14,TV-14,0.6724,True
+Krish Trish and Baltiboy: Face Your Fears,TV-Y7,TV-Y,0.519,False
+Life,TV-MA,TV-MA,0.6784,True
+Dhan Dhana Dhan Goal,TV-14,PG-13,0.2958,False
+The Sons of Sam: A Descent into Darkness,TV-MA,TV-MA,0.7482,True
+Chaar Sahibzaade,TV-PG,TV-14,0.8084,False
+The Pursuit of Happyness,PG-13,PG-13,0.5754,True
+Travis Scott: Look Mom I Can Fly,TV-MA,TV-MA,0.492,True
+The Family Court,TV-MA,TV-14,0.6458,False
+Yu-Gi-Oh! Arc-V,TV-Y7,TV-Y7,0.7098,True
+Cook Off,TV-G,TV-14,0.453,False
+Irul,TV-MA,TV-MA,0.5769,True
+"The Goods: Live Hard, Sell Hard",R,PG-13,0.5432,False
+The Physician,R,TV-MA,0.2901,False
+Sky Rojo,TV-MA,TV-MA,0.8465,True
+Satria Heroes: Revenge of the Darkness,TV-G,PG,0.6642,False
+The Memory of Water,TV-MA,TV-MA,0.3273,True
+Küçük Esnaf,TV-MA,TV-14,0.454,False
+Thriller,TV-MA,TV-14,0.3059,False
+The Angry Birds Movie 2,PG,PG,0.3731,True
+Mohenjo Daro,TV-14,TV-14,0.8664,True
+Rogue City,TV-MA,TV-MA,0.5541,True
+Into the Grizzly Maze,R,R,0.6863,True
+Greg Davies: You Magnificent Beast,TV-MA,TV-MA,0.9348,True
+Roman Empire: Reign of Blood,TV-MA,TV-MA,0.5003,True
+Bad Genius,TV-MA,TV-MA,0.5633,True
+Oktoberfest: Beer & Blood,TV-MA,TV-MA,0.8472,True
+The Bros,TV-14,TV-MA,0.6612,False
+Together For Eternity,TV-G,TV-14,0.4589,False
+The Umbrella Academy,TV-14,TV-MA,0.5937,False
+Freud,TV-MA,TV-MA,0.9548,True
+Detention,TV-MA,TV-MA,0.5707,True
+Fast & Furious Spy Racers,TV-Y7,TV-Y,0.5901,False
+Pacificum: Return to the Ocean,TV-G,TV-MA,0.3137,False
+The Good Detective,TV-MA,TV-14,0.571,False
+Slam,TV-MA,TV-MA,0.6186,True
+The Last Thing He Wanted,R,R,0.5484,True
+The Curse of Oak Island,TV-PG,TV-G,0.3578,False
+Hope: One in a Billion,TV-14,TV-MA,0.3445,False
+Awara Paagal Deewana,TV-14,TV-14,0.4459,True
+Transformers: Robots in Disguise,TV-Y7,TV-Y,0.5047,False
+Kung Fu Panda: Holiday,TV-PG,TV-Y7-FV,0.3475,False
+Tayee,TV-MA,TV-MA,0.5304,True
+Teen Mom 2,TV-14,TV-14,0.6806,True
+Archibald's Next Big Thing,TV-Y7,TV-Y7,0.5106,True
+Jo Koy: In His Elements,TV-MA,TV-MA,0.832,True
+Designated Survivor: 60 Days,TV-14,TV-MA,0.6613,False
+Love Naggers,TV-14,TV-14,0.4314,True
+The Creative Brain,TV-14,TV-14,0.4622,True
+The World We Make,PG,PG-13,0.3314,False
+Fiza,TV-14,TV-14,0.6131,True
+Power Rangers Dino Thunder,TV-Y7,TV-Y7,0.9577,True
+Willy and the Guardians of the Lake: Tales from the Lakeside Winter Adventure,TV-Y,TV-Y,0.4469,True
+13 Reasons Why,TV-MA,TV-MA,0.5891,True
+Dirty Money,TV-MA,TV-MA,0.916,True
+The Least Expected Day: Inside the Movistar Team 2019,TV-MA,TV-MA,0.5284,True
+The Ghost Who Walks,TV-MA,TV-MA,0.4764,True
+Skin Wars,TV-14,TV-PG,0.314,False
+Go! Go! Cory Carson,TV-Y,TV-Y,0.5901,True
+Grass Is Greener,TV-MA,TV-MA,0.4892,True
+NiNoKuni,TV-14,TV-PG,0.2899,False
+Pablo,TV-Y,TV-Y,0.5278,True
+Dad Wanted,TV-14,TV-G,0.5007,False
+Iverson,NR,TV-PG,0.3222,False
+True Memoirs of an International Assassin,TV-14,TV-MA,0.2887,False
+Garbage,TV-MA,TV-PG,0.3546,False
+Andaz Apna Apna,TV-14,TV-14,0.4782,True
+Are We Done Yet?,TV-14,TV-14,0.4814,True
+The Unknown Saint,TV-14,TV-MA,0.3631,False
+Super Monsters Back to School,TV-Y,TV-Y,0.8444,True
+In the Tall Grass,TV-MA,PG-13,0.3097,False
+Portlandia,TV-14,TV-14,0.3824,True
+Beasts of No Nation,TV-MA,R,0.5455,False
+LA 92,R,TV-PG,0.4356,False
+Wet Hot American Summer,TV-MA,TV-MA,0.3911,True
+The Disappearance of Madeleine McCann,TV-14,TV-MA,0.924,False
+Frequency,TV-14,TV-14,0.4875,True
+Horns,R,PG-13,0.4987,False
+Surviving R. Kelly Part II: The Reckoning,TV-MA,TV-MA,0.9754,True
+Bella and the Bulldogs,TV-G,TV-Y,0.5022,False
+Ayana,TV-MA,TV-MA,0.3875,True
+Wannabe Courageous,TV-14,TV-14,0.5857,True
+Kung Fu Panda 2,PG,PG,0.9201,True
+Officer Downe,R,R,0.4814,True
+The Gospel of Matthew,TV-14,TV-14,0.3032,True
+I Am Michael,TV-MA,R,0.4394,False
+The Furchester Hotel,TV-Y,TV-Y,0.4746,True
+Aziz Ansari Live at Madison Square Garden,TV-MA,TV-MA,0.7889,True
+An Unremarkable Christmas,TV-14,TV-MA,0.5306,False
+Roh's Beauty,TV-MA,TV-14,0.7102,False
+Garfield's Fun Fest,TV-Y7,G,0.4399,False
+Soorma,TV-14,TV-14,0.5503,True
+Open Season 2,PG,G,0.2809,False
+Care Bears: Welcome to Care-a-Lot,TV-Y,TV-Y,0.542,True
+Taken,TV-14,TV-MA,0.8425,False
+Last Chance U: Basketball,TV-MA,TV-14,0.3822,False
+The End of Evangelion,TV-MA,TV-PG,0.3281,False
+Small Soldiers,PG-13,PG-13,0.691,True
+Flavorful Origins,TV-G,TV-PG,0.3992,False
+The Haunting of Molly Hartley,PG-13,R,0.4945,False
+Jerry Seinfeld: I'm Telling You for the Last Time,TV-14,TV-MA,0.5294,False
+"Lock, Stock and Two Smoking Barrels",R,R,0.4461,True
+Escape from Mr. Lemoncello’s Library,TV-Y,TV-Y,0.5482,True
+The Making of Frozen Planet,TV-PG,TV-PG,0.5442,True
+Private Network: Who Killed Manuel Buendía?,TV-MA,TV-MA,0.4607,True
+Love Me or Leave Me,TV-14,TV-14,0.7174,True
+Hyperdrive,TV-PG,TV-PG,0.6095,True
+She's Gotta Have It,TV-MA,TV-14,0.5017,False
+My Entire High School Sinking Into the Sea,PG-13,TV-MA,0.2846,False
+THE RUM DIARY,R,PG-13,0.5843,False
+Bibi & Tina: Girls Versus Boys,TV-14,PG,0.2729,False
+Clarence Clemons: Who Do I Think I Am?,TV-MA,TV-MA,0.556,True
+The Last Days of American Crime,TV-MA,R,0.6335,False
+99 Songs (Tamil),TV-14,TV-14,0.4532,True
+Best of Stand-Up 2020,TV-MA,TV-MA,0.6549,True
+Jiu Jitsu,R,R,0.8787,True
+Jarhead: Law of Return,R,R,0.4308,True
+Clash,TV-MA,TV-14,0.3491,False
+If Anything Happens I Love You,PG,PG-13,0.3799,False
+Motu Patlu VS Robo Kids,TV-Y,TV-Y7,0.8266,False
+Revolutionary Love,TV-MA,TV-MA,0.6895,True
+The Final Table,TV-PG,TV-PG,0.4636,True
+Shimla Mirchi,TV-14,TV-14,0.4469,True
+Clive Davis: The Soundtrack of Our Lives,TV-MA,TV-MA,0.4559,True
+Okja,TV-MA,TV-14,0.301,False
+The Great Battle,TV-MA,TV-MA,0.5741,True
+What's New Scooby-Doo?,TV-Y7,TV-PG,0.4038,False
+Shikari,TV-14,TV-14,0.6765,True
+Eddie Murphy: Delirious,TV-MA,TV-MA,0.5232,True
+Harry & Bunnie,TV-Y7,TV-Y7,0.7157,True
+Salt Fat Acid Heat,TV-PG,TV-MA,0.4427,False
+Bareilly Ki Barfi,TV-14,TV-PG,0.431,False
+Lo and Behold: Reveries of the Connected World,PG-13,NR,0.3733,False
+OtherLife,TV-MA,TV-MA,0.5961,True
+Alphablocks,TV-Y,TV-Y,0.5664,True
+Castlevania,TV-MA,TV-MA,0.604,True
+"Good Night, and Good Luck",PG,PG-13,0.492,False
+Twelve Forever,TV-PG,TV-Y,0.5237,False
+Cold Feet,TV-14,TV-14,0.5868,True
+La Grande Chaumière Violette,TV-14,TV-MA,0.4113,False
+Glitter Force Doki Doki,TV-Y7,TV-Y7,0.5496,True
+Suicide (Hitabdut),TV-MA,TV-MA,0.3601,True
+Good Luck Chuck,R,PG-13,0.8188,False
+Tom Segura: Disgraceful,TV-MA,TV-MA,0.7358,True
+Beak & Brain: Genius Birds From Down Under,TV-G,TV-PG,0.688,False
+Move to Heaven,TV-MA,TV-14,0.7273,False
+The Tour,TV-MA,TV-14,0.4936,False
+Masameer - The Movie,TV-14,TV-MA,0.6721,False
+Peepli Live,TV-MA,TV-14,0.3699,False
+The Mansion,TV-MA,TV-MA,0.6802,True
+Monty Python's Flying Circus,TV-14,TV-MA,0.3047,False
+Vincent N Roxxy,R,TV-MA,0.5087,False
+Power Rangers Dino Charge,TV-Y7,TV-Y,0.5041,False
+Billu,TV-PG,TV-14,0.7984,False
+LEGO: Marvel Super Heroes: Maximum Overload,TV-Y7,TV-Y7,0.7575,True
+Pinkfong & Baby Shark's Space Adventure,TV-Y,TV-Y,0.4338,True
+The Show Must Go On: The Queen + Adam Lambert Story,TV-MA,TV-PG,0.3083,False
+House Party 3,R,R,0.4672,True
+The Duchess,TV-MA,TV-MA,0.7332,True
+Bo on the Go!,TV-Y,TV-Y7,0.6221,False
+Hidden in Plain Sight,TV-14,TV-MA,0.535,False
+The International Player,TV-14,TV-14,0.63,True
+The Final Destination,R,R,0.5388,True
+My Sleeping Lover,TV-PG,TV-14,0.7473,False
+Nobody Knows I'm Here,TV-MA,TV-MA,0.8006,True
+Kuroko's Basketball,TV-MA,TV-14,0.5736,False
+Trash Truck,TV-Y,TV-Y7,0.5016,False
+The Invisible Guardian,TV-MA,TV-MA,0.4392,True
+The Strangers: Prey at Night,R,TV-14,0.3271,False
+How to Live Mortgage Free with Sarah Beeny,TV-MA,TV-PG,0.5498,False
+Chris D'Elia: No Pain,TV-MA,TV-MA,0.7579,True
+The Burial of Kojo,TV-14,TV-MA,0.6828,False
+Under Suspicion: Uncovering the Wesphael Case,TV-14,TV-MA,0.7803,False
+The Wedding Coach,TV-MA,TV-G,0.4607,False
+War Horse,PG-13,PG-13,0.7118,True
+Lego DC Comics: Batman Be-Leaguered,TV-Y7,TV-Y,0.4965,False
+Nasha Natasha,TV-PG,TV-PG,0.2753,True
+An Interview with God,TV-PG,TV-PG,0.3497,True
+FirstBorn,TV-MA,TV-MA,0.4869,True
+Monsoon,TV-MA,TV-MA,0.4962,True
+Thunder Force,PG-13,PG-13,0.4226,True
+Leyla Everlasting,TV-MA,TV-MA,0.4696,True
+Here Comes the Rain,TV-MA,TV-MA,0.5305,True
+Satu Hari,TV-PG,TV-14,0.5781,False
+Ellen DeGeneres: Relatable,TV-MA,TV-MA,0.5803,True
+Cristina,TV-14,TV-G,0.3764,False
+Viswasapoorvam Mansoor,TV-14,TV-14,0.6544,True
+Walk Away from Love,TV-14,PG-13,0.2136,False
+American Factory: A Conversation with the Obamas,TV-G,TV-PG,0.4697,False
+The Big Show Show,TV-G,TV-Y,0.5984,False
+Green Room,R,R,0.5404,True
+Wine Country,R,PG-13,0.4103,False
+Memories of a Teenager,TV-MA,TV-MA,0.4538,True
+The Riot Club,R,TV-MA,0.2952,False
+Breaking Boundaries: The Science Of Our Planet,TV-PG,TV-14,0.3588,False
+The Christmas Chronicles: Part Two,PG,PG,0.4771,True
+Stealing History,TV-PG,TV-PG,0.3837,True
+Space Sweepers,TV-MA,TV-MA,0.5462,True
+Numero Zero. The Roots of Italian Rap,TV-MA,TV-MA,0.3823,True
+JJ+E,TV-MA,TV-14,0.4592,False
+Barça Dreams,TV-MA,TV-MA,0.2738,True
+Jen Kirkman: Just Keep Livin’?,TV-MA,TV-MA,0.6564,True
+Danger Mouse,TV-Y7,TV-Y,0.6259,False
+The Circle Brazil,TV-MA,TV-G,0.3596,False
+Ek Hasina Thi,TV-MA,TV-14,0.7213,False
+Dangerous Roads,TV-MA,TV-MA,0.3578,True
+College Romance,TV-MA,TV-14,0.5063,False
+American Assassin,R,R,0.8237,True
+Asura: The City of Madness,NR,NR,0.541,True
+Little Dragon Maiden,TV-14,TV-14,0.7155,True
+Fantastic Fungi,TV-14,TV-MA,0.4201,False
+The Con Is On,R,R,0.571,True
+Deewangee,TV-MA,TV-14,0.4932,False
+Pui Pui Molcar,TV-Y7,TV-Y,0.5523,False
+Miss Dynamite,TV-14,TV-MA,0.6425,False
+Between Maybes,TV-14,TV-14,0.4974,True
+Jaan-E-Mann: Let's Fall in Love... Again,TV-14,TV-14,0.6574,True
+Clickbait,TV-MA,TV-MA,0.6996,True
+Semana Santa,TV-MA,NR,0.2941,False
+Journey of an African Colony,TV-MA,TV-PG,0.423,False
+"Best Wishes, Warmest Regards: A Schitt's Creek Farewell",TV-MA,TV-PG,0.5943,False
+Big Timber,TV-14,TV-G,0.3926,False
+Your Name Engraved Herein,TV-MA,TV-MA,0.5549,True
+Little Boxes,TV-MA,R,0.383,False
+Barbie Dreamhouse Adventures: Go Team Roberts,TV-Y,TV-Y,0.5332,True
+Earth's Natural Wonders,TV-PG,TV-PG,0.964,True
+Ni de coña,TV-MA,TV-MA,0.7872,True
+Matichya Chuli,TV-14,TV-14,0.5787,True
+Hotel Transylvania,TV-Y7,TV-Y7,0.501,True
+High & Low The Movie 2 / End of Sky,TV-MA,TV-MA,0.5181,True
+Kevin James: Sweat the Small Stuff,TV-PG,TV-MA,0.6092,False
+Go! Live Your Way,TV-PG,TV-Y7,0.4819,False
+Expelled from Paradise,TV-MA,PG-13,0.5419,False
+Natural Born Pranksters,R,NR,0.3438,False
+Dieter Nuhr: Nuhr in Berlin,TV-MA,TV-MA,0.8929,True
+The Swarm,TV-14,TV-MA,0.657,False
+Strangers from Hell,TV-MA,TV-MA,0.6923,True
+Loudon Wainwright III: Surviving Twin,TV-14,TV-MA,0.3936,False
+Love Me As I Am,TV-PG,TV-14,0.5475,False
+Last Flight to Abuja,TV-14,TV-MA,0.4259,False
+Christmas in the Heartland,TV-PG,R,0.4648,False
+Never Heard,TV-PG,TV-MA,0.2559,False
+Tootsies & The Fake,TV-MA,TV-MA,0.5139,True
+Wrong Kind of Black,TV-MA,TV-MA,0.7278,True
+Take My Brother Away,TV-14,TV-MA,0.4527,False
+Social Animals,TV-MA,TV-MA,0.3881,True
+The Push,TV-MA,TV-MA,0.4492,True
+Hello Brother,TV-14,TV-14,0.5088,True
+Blind Intersections,TV-MA,TV-14,0.4169,False
+Deadly Switch,TV-PG,TV-MA,0.37,False
+Nature's Weirdest Events,TV-PG,TV-PG,0.4843,True
+The Girl Allergic to Wi-Fi,TV-MA,TV-14,0.3902,False
+Street Food: Latin America,TV-PG,TV-MA,0.6644,False
+If I were an Animal,TV-G,TV-Y7,0.5441,False
+Lorai: Play to Live,TV-14,TV-14,0.4546,True
+Back with the Ex,TV-MA,TV-14,0.4868,False
+Virgin River,TV-14,TV-MA,0.5167,False
+The Doll,TV-MA,TV-MA,0.3166,True
+True: Rainbow Rescue,TV-Y,TV-Y,0.9221,True
+Beauties of the Night,TV-MA,TV-MA,0.4053,True
+Ocean's Thirteen,PG-13,PG-13,0.5714,True
+"Frankenstein’s Monster’s Monster, Frankenstein",TV-14,TV-MA,0.4594,False
+Kill Hitler! The Luck of the Devil,TV-14,TV-PG,0.4345,False
+Lil Peep: Everybody’s Everything,TV-MA,TV-MA,0.6369,True
+R.K.Nagar,TV-14,TV-14,0.7152,True
+Dark Skies,PG-13,PG-13,0.567,True
+Ginny & Georgia,TV-14,TV-14,0.4813,True
+Swearnet: The Movie,NC-17,TV-MA,0.3131,False
+Sword Art Online,TV-MA,TV-MA,0.5036,True
+Felix Lobrecht: Hype,TV-MA,TV-MA,0.8108,True
+Word Party,TV-Y,TV-Y,0.5969,True
+The Honeymoon Stand Up Special,TV-MA,TV-MA,0.4488,True
+50M2,TV-MA,TV-MA,0.7763,True
+Holiday Rush,TV-PG,TV-PG,0.5242,True
+"Sexo, Pudor y Lagrimas",R,R,0.2667,True
+The Runaways,R,R,0.6956,True
+Table Manners,TV-MA,TV-14,0.35,False
+"Crouching Tiger, Hidden Dragon",PG-13,TV-14,0.4088,False
+The Haunting in Connecticut 2: Ghosts of Georgia,R,R,0.4936,True
+Haywire,R,R,0.6679,True
+Super Monsters: Dia de los Monsters,TV-Y,TV-Y,0.894,True
+Islands of Faith,TV-PG,TV-14,0.302,False
+The Matrix Reloaded,R,R,0.6373,True
+Bir Baba Hindu,TV-MA,TV-14,0.3887,False
+A Perfect Ending,TV-MA,R,0.5942,False
+The First Temptation of Christ,TV-MA,TV-MA,0.3729,True
+Cocaine,TV-14,TV-G,0.2909,False
+I Am Kalam,TV-PG,PG,0.2712,False
+Fireplace 4K: Crackling Birchwood from Fireplace for Your Home,TV-G,TV-G,0.5632,True
+Ibrahim a Fate to Define,TV-PG,TV-14,0.4222,False
+Myth & Mogul: John DeLorean,TV-14,TV-MA,0.922,False
+Earth and Blood,TV-MA,TV-MA,0.6242,True
+"Monster High: Frights, Camera, Action!",TV-Y7,TV-Y7,0.7125,True
+Mississippi Grind,R,R,0.7902,True
+Get In,TV-MA,TV-MA,0.5153,True
+Stree,TV-MA,TV-14,0.4043,False
+Time to Dance,TV-PG,TV-14,0.5145,False
+Dilan 1991,TV-14,TV-14,0.7515,True
+The Blue Elephant 2,TV-MA,TV-MA,0.5668,True
+Kolaiyuthir Kaalam,TV-14,TV-14,0.5929,True
+Creep,R,TV-MA,0.3739,False
+Luka Chuppi,TV-PG,TV-14,0.5283,False
+I Am Maris,TV-14,TV-PG,0.5519,False
+A Choo,TV-14,TV-MA,0.4862,False
+Chef's Table: France,TV-14,TV-14,0.3347,True
+A Bridge Too Far,PG,PG,0.692,True
+Red Trees,TV-PG,TV-MA,0.369,False
+Outside the Wire,R,R,0.6557,True
+Rogue Warfare: The Hunt,R,R,0.7132,True
+Locke,R,R,0.4612,True
+Boy Missing,TV-MA,TV-MA,0.5894,True
+Poster Boys,PG-13,TV-PG,0.3737,False
+Close Your Eyes Before It’s Dark,TV-14,TV-MA,0.4682,False
+Beast Legends,TV-PG,TV-14,0.3981,False
+The Seven Deadly Sins,TV-14,TV-MA,0.497,False
+The Dancer,TV-MA,TV-14,0.3757,False
+MegaTruckers,TV-PG,TV-PG,0.3257,True
+Super Nani,TV-PG,TV-14,0.4727,False
+Mary and the Witch's Flower,PG,PG,0.5227,True
+Operation Varsity Blues: The College Admissions Scandal,R,TV-14,0.312,False
+Rajma Chawal,TV-MA,TV-14,0.6331,False
+Immortals,TV-MA,TV-MA,0.7645,True
+"LeapFrog: Sing-along, Read-along",TV-Y,TV-Y7,0.5792,False
+"Love, Guaranteed",TV-PG,TV-MA,0.5322,False
+Ali's Wedding,TV-MA,TV-MA,0.6877,True
+Picture a Scientist,TV-MA,TV-MA,0.2803,True
+Tee Shot: Ariya Jutanugarn,TV-14,TV-G,0.351,False
+Dream Big: Engineering Our World,TV-G,TV-PG,0.5134,False
+Masameer County,TV-MA,TV-MA,0.5992,True
+Transformers Prime,TV-Y7,TV-Y,0.5161,False
+Errementari: The Blacksmith and the Devil,TV-MA,TV-MA,0.799,True
+Little Singham: Legend of Dugabakka,TV-Y7,TV-Y,0.3627,False
+Park Na-rae: Glamour Warning,TV-MA,TV-MA,0.7581,True
+The Clovehitch Killer,TV-MA,R,0.735,False
+Adam Ruins Everything,TV-14,TV-PG,0.5527,False
+Dumb and Dumberer: When Harry Met Lloyd,PG-13,PG-13,0.6551,True
+Einsatzgruppen: The Nazi Death Squads,TV-MA,TV-PG,0.4067,False
+Radiopetti,TV-PG,TV-14,0.287,False
+All the Freckles in the World,TV-14,TV-MA,0.4259,False
+Famous in Ahmedabad,TV-14,TV-PG,0.5091,False
+The Pianist,R,R,0.4326,True
+Cat People,TV-14,TV-MA,0.3941,False
+The Ripper,TV-MA,TV-MA,0.5974,True
+Eyyvah Eyyvah 2,TV-PG,TV-MA,0.3385,False
+Sorry To Disturb,TV-14,TV-14,0.7681,True
+Three Wives One Husband,TV-14,TV-PG,0.6139,False
+Violet Evergarden,TV-14,TV-14,0.5273,True
+Adrishya,TV-14,TV-14,0.4897,True
+Monty Python's Fliegender Zirkus,TV-MA,TV-14,0.2761,False
+Igor,PG,PG,0.5568,True
+Rehmataan,TV-14,TV-14,0.6318,True
+Tope: The Bait,TV-14,TV-14,0.4107,True
+Fate/Zero,TV-MA,TV-MA,0.4126,True
+Flock of Four,TV-MA,TV-MA,0.6426,True
+A Futile and Stupid Gesture,TV-MA,PG-13,0.4574,False
+Tremors 5: Bloodline,PG-13,PG-13,0.3744,True
+Raising Dion,TV-PG,TV-G,0.5662,False
+What the Health,TV-PG,TV-PG,0.437,True
+Nailed It! Holiday!,TV-PG,TV-MA,0.6208,False
+Bebe's Kids,PG-13,PG-13,0.2608,True
+Ugly Delicious,TV-MA,TV-MA,0.6593,True
+For Your Own Good,TV-MA,TV-MA,0.7143,True
+The 12th Man,TV-MA,TV-MA,0.4657,True
+Bhavesh Joshi Superhero,TV-14,TV-14,0.5408,True
+My Stupid Boss 2,TV-14,TV-14,0.4137,True
+Love You... Love You Not,TV-14,TV-14,0.4101,True
+Garuda Di Dadaku,TV-PG,PG,0.4662,False
+Bureau of Magical Things,TV-G,TV-Y7,0.2906,False
+Clair Obscur,TV-MA,TV-MA,0.4713,True
+"River, el más grande siempre",TV-G,TV-14,0.5167,False
+White Rabbit Project,TV-14,TV-PG,0.3809,False
+The Kominsky Method,TV-MA,TV-MA,0.749,True
+Into the Wind,TV-MA,TV-MA,0.3935,True
+Betaal,TV-MA,TV-MA,0.797,True
+Martyrs of Marriage,TV-14,TV-14,0.3979,True
+Love You to the Stars and Back,TV-14,TV-14,0.417,True
+Hard Kill,R,R,0.7038,True
+Inconceivable,R,R,0.3999,True
+Flinch,TV-PG,TV-PG,0.7203,True
+Ahista Ahista,TV-14,TV-14,0.641,True
+Before I Wake,PG-13,R,0.4192,False
+Deranged,TV-14,TV-14,0.4311,True
+W/ Bob & David,TV-MA,TV-14,0.4642,False
+Best of the Best,PG-13,PG-13,0.4483,True
+Miss Stevens,NR,TV-MA,0.4812,False
+American Son,TV-MA,TV-MA,0.2636,True
+Due Date,R,PG-13,0.4904,False
+Pokémon the Movie: I Choose You!,TV-Y7,PG,0.4327,False
+Kung Fu Panda,PG,PG,0.914,True
+Nang Nak,TV-MA,TV-14,0.2548,False
+The Promised Neverland,TV-14,TV-MA,0.5828,False
+"Money, Explained",TV-14,TV-MA,0.3335,False
+The Lost Brother,TV-MA,TV-MA,0.5355,True
+Sankofa,TV-MA,R,0.3742,False
+Medici: Masters of Florence,TV-MA,TV-MA,0.7015,True
+Carmen Sandiego,TV-Y7,TV-Y,0.4869,False
+Super Bheem,TV-Y,TV-Y,0.5379,True
+Black Mirror,TV-MA,TV-MA,0.632,True
+Girlfriend's Day,TV-MA,TV-MA,0.5319,True
+Camp X-Ray,R,R,0.4507,True
+My Secret Romance,TV-14,TV-MA,0.6758,False
+Russell Madness,PG,PG,0.2662,True
+Bhagam Bhag,TV-14,TV-14,0.6122,True
+The Cell,TV-MA,TV-MA,0.5134,True
+Easy Fortune Happy Life,TV-MA,TV-PG,0.4979,False
+Chewing Gum,TV-MA,TV-MA,0.7124,True
+What We Started,TV-MA,TV-MA,0.3971,True
+Ralph Breaks the Internet: Wreck-It Ralph 2,PG,PG,0.722,True
+Supernatural,TV-14,TV-MA,0.528,False
+Andhakaaram,TV-14,TV-14,0.5409,True
+The End of the F***ing World,TV-MA,TV-MA,0.7993,True
+3 Seconds Divorce,TV-PG,TV-PG,0.5251,True
+Alan Saldaña: Locked Up,TV-MA,TV-MA,0.5936,True
+Counterfeiting in Suburbia,TV-14,TV-MA,0.32,False
+Fred Claus,PG,PG,0.886,True
+Ghosts of Sugar Land,TV-MA,TV-PG,0.5965,False
+Countdown to Death: Pablo Escobar,TV-MA,TV-PG,0.3494,False
+Peace Haven,TV-14,TV-MA,0.3495,False
+Jab Harry Met Sejal,TV-MA,TV-PG,0.465,False
+Sebastian Maniscalco: What's Wrong with People?,TV-MA,TV-MA,0.4844,True
+Geronimo Stilton,TV-Y,TV-PG,0.3402,False
+London Spy,TV-MA,TV-14,0.3412,False
+Voulez-vous rire avec moi ce soir?,TV-MA,TV-14,0.4746,False
+Octonauts & the Ring of Fire,TV-Y,TV-Y,0.487,True
+Harold Shipman - Driven to Kill,TV-14,TV-G,0.3257,False
+Die Ontwaking,TV-MA,TV-MA,0.3564,True
+Pierre Jackson,TV-MA,TV-MA,0.4104,True
+Transformers: War For Cybertron Trilogy,TV-Y7,TV-MA,0.5109,False
+Santa Clarita Diet,TV-MA,TV-MA,0.7423,True
+Hum Aapke Hain Koun,TV-14,TV-14,0.5823,True
+The Spooky Tale of Captain Underpants Hack-a-ween,TV-Y7,TV-Y,0.3676,False
+Level 16,TV-14,R,0.4356,False
+Underdogs,PG,PG,0.5885,True
+Hjørdis,TV-MA,TV-MA,0.509,True
+Good Time,R,R,0.5571,True
+"Alias JJ, la celebridad del mal",TV-MA,TV-14,0.3405,False
+Surat Dari Praha,TV-14,TV-14,0.4638,True
+Strain,TV-MA,TV-14,0.4383,False
+Murder Maps,TV-MA,TV-MA,0.4906,True
+The Seven Five,R,PG-13,0.3026,False
+Major Payne,PG-13,PG-13,0.7108,True
+Holidays,TV-MA,TV-MA,0.4075,True
+Anthony Kaun Hai?,TV-14,TV-14,0.7608,True
+Katti Batti,TV-14,TV-14,0.6108,True
+Aliens Stole My Body,PG,PG,0.4464,True
+Love and Shukla,TV-MA,TV-PG,0.4334,False
+Mimi,TV-14,TV-14,0.5028,True
+Austin Powers: The Spy Who Shagged Me,PG-13,PG-13,0.6201,True
+Pajanimals,TV-Y,TV-Y,0.5256,True
+Caregiver,TV-14,TV-14,0.2281,True
+Incorruptible,TV-MA,NR,0.2846,False
+A Man For The Week End,TV-14,TV-14,0.5173,True
+Vampire Knight,TV-14,TV-14,0.4566,True
+Monty Don's Italian Gardens,TV-G,TV-G,0.5027,True
+The Autopsy of Jane Doe,R,R,0.3886,True
+Bad Rap,TV-MA,TV-MA,0.4041,True
+Namak Halaal,TV-14,TV-14,0.7268,True
+Abzurdah,TV-MA,TV-MA,0.4698,True
+Here and There,TV-MA,TV-14,0.4724,False
+Red Oleanders Raktokarobi,TV-14,TV-14,0.3993,True
+Simplemente Manu NNa,TV-MA,TV-MA,0.9303,True
+El final del paraíso,TV-MA,TV-MA,0.9064,True
+The Plagues of Breslau,TV-MA,TV-14,0.4589,False
+El Camino Christmas,TV-MA,TV-MA,0.3435,True
+Get on Up,PG-13,R,0.4951,False
+13 Sins,R,R,0.5899,True
+Seven and Me,TV-Y,TV-Y,0.4615,True
+Heartthrob,TV-MA,TV-14,0.5106,False
+Cuba and the Cameraman,TV-14,TV-MA,0.4939,False
+Get Even,TV-PG,TV-MA,0.9505,False
+Tramps,TV-MA,TV-MA,0.6366,True
+What Keeps You Alive,R,R,0.4241,True
+Tree Man,TV-PG,NR,0.4418,False
+Boushkash,TV-MA,TV-14,0.6166,False
+Sexify,TV-MA,TV-MA,0.6871,True
+Sparkle,PG,PG,0.5712,True
+Marvel's The Defenders,TV-MA,TV-MA,0.7806,True
+A Russell Peters Christmas,NR,TV-MA,0.4753,False
+Once In A Lifetime Sessions with Nile Rodgers,TV-PG,TV-PG,0.4505,True
+Daniel Sloss: Live Shows,TV-MA,TV-MA,0.4689,True
+Cooked,TV-14,TV-PG,0.3382,False
+Robin Hood: The Rebellion,TV-14,TV-MA,0.6029,False
+The Disastrous Life of Saiki K.: Reawakened,TV-14,TV-14,0.548,True
+El testigo,TV-14,TV-MA,0.3723,False
+Angela's Christmas,TV-Y,TV-Y,0.8994,True
+Blown Away,TV-14,TV-14,0.3461,True
+Who's the One,TV-14,TV-14,0.8926,True
+Victim of Beauty,TV-14,TV-PG,0.3481,False
+Chicago Typewriter,TV-14,TV-14,0.8271,True
+BNK48: Girls Don't Cry,TV-14,TV-MA,0.3796,False
+For the Broken Hearted,TV-14,TV-14,0.4942,True
+Scooby-Doo!: Mystery Incorporated,TV-Y7,TV-PG,0.3621,False
+Chhota Bheem Ka Romani Adventure,TV-Y7,TV-Y,0.5815,False
+Soldier,TV-14,TV-14,0.8105,True
+Back to the 90s,TV-14,TV-MA,0.3363,False
+Casino Royale,PG-13,PG-13,0.638,True
+My Perfect Romance,PG,TV-MA,0.4252,False
+World's Most Wanted,TV-14,TV-MA,0.8119,False
+Kuntilanak,TV-14,TV-MA,0.6915,False
+Hajwala: The Missing Engine,TV-PG,TV-MA,0.5096,False
+Swordfish,R,R,0.5395,True
+Ozark,TV-MA,TV-MA,0.8811,True
+The Look of Silence,PG-13,NR,0.2878,False
+Oh Darling Yeh Hai India,TV-14,TV-14,0.6865,True
+The Last Boy Scout,R,PG-13,0.4938,False
+Intersection,TV-MA,TV-14,0.4095,False
+The House of Flowers,TV-MA,TV-MA,0.8788,True
+Takki,TV-14,TV-MA,0.5297,False
+Devilman Crybaby,TV-MA,TV-14,0.4455,False
+Horrid Henry's Gross Day Out,TV-Y,TV-Y,0.4696,True
+True: Tricky Treat Day,TV-Y,TV-Y,0.9182,True
+Iliza Shlesinger: Unveiled,TV-MA,TV-MA,0.7624,True
+Outer Banks,TV-MA,TV-14,0.5165,False
+Opium and the Kung Fu Master,TV-MA,TV-14,0.7271,False
+Star Trek: The Next Generation,TV-PG,TV-PG,0.3634,True
+Dark Crimes,R,R,0.6168,True
+Jonathan,TV-MA,R,0.4075,False
+Record of Ragnarok,TV-MA,TV-PG,0.3394,False
+Angu Vaikuntapurathu (Malayalam),TV-14,TV-14,0.7618,True
+Dorohedoro,TV-MA,TV-14,0.4905,False
+Layer Cake,R,PG-13,0.3351,False
+Paper Year,TV-MA,TV-MA,0.5408,True
+Maya Memsaab,TV-14,TV-MA,0.2448,False
+Aerials,TV-14,TV-14,0.4327,True
+187,R,R,0.7782,True
+The Haunting of Hill House,TV-MA,TV-MA,0.7356,True
+الف مبروك,TV-14,TV-14,0.7392,True
+The Frankenstein Chronicles,TV-MA,TV-MA,0.6655,True
+Marvel's Jessica Jones,TV-MA,TV-MA,0.9147,True
+My Country: The New Age,TV-14,TV-MA,0.6629,False
+Goldie,TV-MA,PG,0.2717,False
+John Mulaney & The Sack Lunch Bunch,TV-PG,TV-PG,0.2057,True
+Ha Unlimited,TV-MA,TV-PG,0.4028,False
+The Men Who Stare at Goats,R,R,0.4913,True
+Who's the Boss,TV-MA,TV-14,0.649,False
+Philadelphia,PG-13,R,0.6557,False
+Generation 56k,TV-MA,TV-MA,0.5431,True
+The Trial,TV-MA,TV-MA,0.9476,True
+Battlefield Recovery,TV-PG,TV-PG,0.4674,True
+Batman: The Killing Joke,R,R,0.43,True
+La Révolution,TV-MA,TV-MA,0.8981,True
+Coffee & Kareem,TV-MA,R,0.4432,False
+Tanu Weds Manu,TV-14,TV-14,0.7821,True
+Victor,PG-13,R,0.4771,False
+Cinderella and the Four Knights,TV-PG,TV-14,0.8003,False
+The Coldest Game,TV-MA,TV-MA,0.6293,True
+Austin Powers in Goldmember,PG-13,PG-13,0.5401,True
+Outlawed,TV-MA,R,0.6641,False
+Dhanak,TV-PG,TV-14,0.373,False
+Chip and Potato,TV-Y,TV-Y,0.4777,True
+Paava Kadhaigal,TV-MA,TV-MA,0.7282,True
+Droppin' Cash: Los Angeles,TV-MA,TV-G,0.3297,False
+Clouds of Sils Maria,R,TV-MA,0.3341,False
+NOVA: Killer Hurricanes,TV-PG,TV-PG,0.5119,True
+Little Singham: Kaal Ka Badla,TV-Y7,TV-Y7,0.5538,True
+Let It Fall: Los Angeles 1982-1992,TV-MA,TV-MA,0.4852,True
+Fabulous Lives of Bollywood Wives,TV-MA,TV-14,0.3315,False
+Hot Date,TV-MA,TV-PG,0.438,False
+How the Grinch Stole Christmas,PG,PG,0.744,True
+The November Man,R,R,0.8314,True
+Shortcut Safari,TV-PG,TV-14,0.4092,False
+APEX: The Story of the Hypercar,NR,NR,0.4185,True
+Martial Arts of Shaolin,R,TV-14,0.7604,False
+NOVA: Prediction by the Numbers,TV-G,TV-PG,0.7538,False
+Malibu Rescue: The Series,TV-G,TV-Y7,0.7052,False
+Natascha Kampusch: The Whole Story,TV-14,TV-Y,0.2539,False
+El sendero de la anaconda,TV-14,TV-MA,0.3466,False
+The Innocent Man,TV-MA,TV-MA,0.6469,True
+Steve Martin and Martin Short: An Evening You Will Forget for the Rest of Your Life,TV-14,TV-MA,0.8028,False
+Angels & Demons,PG-13,PG-13,0.5998,True
+Kota Factory,TV-MA,TV-MA,0.6319,True
+The Cook of Castamar,TV-MA,TV-MA,0.8722,True
+StoryBots Super Songs,TV-Y,TV-Y7,0.5212,False
+Civilizations,TV-14,TV-14,0.3382,True
+The Blue Planet: A Natural History of the Oceans,TV-G,TV-PG,0.4275,False
+The Spectacular Now,R,R,0.747,True
+Hurricane Bianca,TV-MA,NR,0.4282,False
+Marc Maron: Thinky Pain,TV-MA,R,0.4467,False
+The Good Neighbor,TV-MA,TV-MA,0.6447,True
+DOTA: Dragon's Blood,TV-MA,TV-MA,0.2793,True
+The Ruthless,TV-MA,TV-MA,0.8089,True
+Dragonheart: Vengeance,PG-13,R,0.384,False
+Children of God,TV-MA,TV-PG,0.2622,False
+Dennis and Gnasher Unleashed,TV-Y,TV-Y7,0.4382,False
+Elaan,TV-14,TV-14,0.5441,True
+Head Count,TV-MA,TV-MA,0.5235,True
+Tellur Aliens,TV-Y7,TV-Y,0.4056,False
+Gran Torino,R,PG-13,0.7244,False
+Hashoter Hatov,TV-MA,TV-MA,0.4822,True
+I Am Sam,PG-13,PG-13,0.5358,True
+Viceroy's House,NR,TV-MA,0.3598,False
+Little Singham: Mahabali,TV-Y7,TV-Y7,0.5893,True
+Tusk,R,R,0.5612,True
+In Our Mothers' Gardens,TV-MA,TV-MA,0.3926,True
+My Happy Family,TV-14,TV-MA,0.364,False
+Bhaji In Problem,TV-14,TV-14,0.6741,True
+Halston,TV-MA,TV-MA,0.5029,True
+We Summon the Darkness,R,TV-MA,0.2715,False
+Locked Up,TV-MA,TV-MA,0.9602,True
+Bachelor Girls,TV-MA,TV-G,0.3335,False
+Manifest,TV-14,TV-14,0.5025,True
+My Heroes Were Cowboys,PG,TV-PG,0.3231,False
+Alibaba Aur 40 Chor,TV-14,R,0.3598,False
+Bonnie and Clyde,R,G,0.4208,False
+Money for Nothing,TV-PG,TV-MA,0.2675,False
+Legion,R,PG-13,0.5932,False
+Buddha,TV-PG,TV-14,0.4433,False
+The 2nd,TV-MA,R,0.662,False
+Casino Tycoon,TV-MA,TV-14,0.4433,False
+Grillo vs Grillo,TV-MA,TV-MA,0.5662,True
+Lego Friends: Girls on a Mission,TV-Y,TV-Y,0.4379,True
+Le K Benzema,TV-14,TV-MA,0.4614,False
+Catwalk: Tales from the Cat Show Circuit,TV-PG,TV-MA,0.3559,False
+Worn Stories,TV-MA,TV-MA,0.4086,True
+Being Elmo: A Puppeteer's Journey,PG,TV-PG,0.2563,False
+Iron Fists and Kung-Fu Kicks,TV-MA,TV-MA,0.4394,True
+The Accountant of Auschwitz,TV-14,TV-MA,0.4826,False
+Abby Sen,TV-PG,TV-14,0.4781,False
+Alexandria ... Why?,TV-MA,TV-14,0.5011,False
+Half & Half,TV-14,TV-14,0.5446,True
+Manje Bistre,TV-14,TV-14,0.5909,True
+Kingdom: Ashin of the North,TV-MA,TV-MA,0.6876,True
+Dying to Tell,TV-MA,TV-MA,0.6701,True
+Hollywood,TV-MA,TV-MA,0.6991,True
+Alexis Viera: A Story of Surviving,TV-MA,TV-MA,0.2612,True
+Ghost Tears,TV-MA,TV-14,0.4484,False
+Ethos,TV-MA,TV-MA,0.7389,True
+Blade Runner: The Final Cut,R,PG,0.4961,False
+Frozen Planet,TV-PG,TV-PG,0.6125,True
+Waiting for Superman,PG,PG-13,0.5225,False
+The Red Sea Diving Resort,TV-MA,R,0.4872,False
+Brother in Love,TV-MA,TV-MA,0.5025,True
+The 4th Company,TV-MA,TV-MA,0.5141,True
+Marco Polo,TV-MA,TV-MA,0.6023,True
+Great News,TV-14,TV-MA,0.3644,False
+Top Secret UFO Projects: Declassified,TV-PG,TV-14,0.3893,False
+Zig & Sharko,TV-Y7,TV-Y,0.6,False
+Chris Rock Total Blackout: The Tamborine Extended Cut,TV-MA,TV-MA,0.5046,True
+Munafik 2,TV-MA,TV-MA,0.5592,True
+Lugar de Mulher,TV-MA,TV-MA,0.681,True
+Passenger 57,R,R,0.4702,True
+Hank: Five Years from the Brink,TV-14,PG,0.2818,False
+Baahubali 2: The Conclusion (Tamil Version),TV-MA,TV-14,0.6128,False
+Cut Bank,R,R,0.6467,True
+StarBeam: Halloween Hero,TV-Y,TV-Y,0.975,True
+Extinction,TV-MA,PG-13,0.4494,False
+On the Verge,TV-MA,TV-MA,0.7478,True
+Smoke & Mirrors,TV-14,TV-MA,0.3741,False
+Chhota Bheem: Bheem vs Aliens,TV-Y7,TV-Y7,0.7488,True
+The Liar and His Lover,TV-PG,TV-14,0.8271,False
+Super Monsters Monster Pets,TV-Y,TV-Y,0.5336,True
+Girls Incarcerated,TV-MA,TV-MA,0.4448,True
+BuyBust,TV-MA,TV-MA,0.4939,True
+JT LeRoy,R,R,0.7702,True
+Happy Anniversary,TV-MA,TV-MA,0.467,True
+Mahjong Heroes,TV-PG,TV-14,0.5523,False
+The Silence of the Marsh,TV-MA,TV-MA,0.7584,True
+When I See You Again,TV-14,TV-PG,0.5957,False
+Black Ink Crew New York,TV-14,TV-14,0.3773,True
+Cemara's Family,TV-G,TV-G,0.4819,True
+Safety Not Guaranteed,R,R,0.4668,True
+A Little Chaos,R,R,0.548,True
+Gol Maal,TV-PG,TV-PG,0.5541,True
+The Beginning of Life: The Series,TV-PG,TV-PG,0.4934,True
+Superman Returns,PG-13,PG-13,0.6835,True
+Signal,TV-MA,TV-MA,0.4374,True
+The Monster,R,R,0.5489,True
+Hazaaron Khwaishein Aisi,TV-MA,TV-14,0.5599,False
+Stowaway,TV-MA,TV-MA,0.8759,True
+The Holy Man,TV-14,TV-14,0.5183,True
+LEGO Marvel Super Heroes: Avengers Reassembled!,TV-Y7,TV-Y,0.4576,False
+The Green Inferno,R,R,0.7664,True
+Mr. Young,TV-G,TV-G,0.4621,True
+Mowgli: Legend of the Jungle,PG-13,PG-13,0.2769,True
+Starting Over Again,TV-14,TV-14,0.517,True
+Wind River,R,R,0.6747,True
+Holiday Secrets,TV-MA,TV-MA,0.6828,True
+The Christmas Candle,PG,R,0.3924,False
+Mutiny on the Bounty,TV-PG,G,0.34,False
+Back Street Girls -GOKUDOLS-,TV-MA,TV-14,0.6531,False
+Elite Short Stories: Guzmán Caye Rebe,TV-MA,TV-MA,0.8305,True
+Devil's Bride,TV-MA,R,0.5535,False
+Hostage House,TV-14,TV-14,0.3885,True
+Look Who's Back,NR,TV-MA,0.4449,False
+Deep Water,TV-MA,TV-MA,0.5385,True
+Hotel Pacific,TV-MA,TV-MA,0.3807,True
+A Haunted House,R,R,0.4424,True
+Kicking and Screaming,R,R,0.5115,True
+The Eyes of My Mother,R,TV-MA,0.3029,False
+Hungerford,TV-MA,R,0.3242,False
+Roped,PG,TV-PG,0.3674,False
+Peaky Blinders,TV-MA,TV-MA,0.7869,True
+Love Ni Bhavai,TV-14,TV-14,0.501,True
+Miss Julie,PG-13,TV-MA,0.3713,False
+Children of the Sea,TV-PG,TV-14,0.3681,False
+Nobody Speak: Trials of the Free Press,TV-14,TV-PG,0.393,False
+My Dear Boy,TV-MA,TV-14,0.4714,False
+Patriot Games,R,R,0.6061,True
+Lilyhammer,TV-MA,TV-MA,0.5056,True
+My Ex & Whys,TV-14,TV-MA,0.5033,False
+Thus Spoke Kishibe Rohan,TV-MA,TV-MA,0.3373,True
+Eugenie Nights,TV-14,TV-14,0.636,True
+"Crouching Tiger, Hidden Dragon: Sword of Destiny",PG-13,R,0.3462,False
+Don't Look Down,TV-MA,TV-MA,0.3953,True
+The Interpreter,PG-13,R,0.492,False
+Because We're Heading Out,TV-14,TV-14,0.6158,True
+Ek Jaan Hain Hum,TV-14,TV-14,0.7359,True
+Cooking on High,TV-MA,TV-PG,0.7348,False
+Azali,TV-14,TV-14,0.4247,True
+Alles ist gut,TV-MA,TV-MA,0.6468,True
+The Naked Gun 2 1/2: The Smell of Fear,PG-13,PG-13,0.5722,True
+Bert Kreischer: Secret Time,TV-MA,TV-MA,0.7314,True
+The Crowned Clown,TV-14,TV-14,0.5922,True
+Must Be... Love,TV-14,TV-MA,0.4325,False
+Jumping the Broom,PG-13,PG-13,0.5702,True
+Dad's Army,TV-PG,TV-MA,0.3534,False
+Two Catalonias,TV-MA,TV-MA,0.598,True
+Mala Kahich Problem Nahi,TV-PG,TV-14,0.6329,False
+Sadma,TV-14,TV-14,0.6514,True
+L.A.’s Finest,TV-MA,TV-MA,0.8249,True
+"Justice, My Foot!",TV-14,TV-14,0.7239,True
+Akulah Balqis,TV-14,TV-14,0.5268,True
+Minute to Win It,TV-PG,TV-14,0.3574,False
+A Christmas Prince: The Royal Baby,TV-PG,TV-PG,0.4519,True
+Tony Manero,TV-MA,TV-MA,0.2403,True
+Revenge,TV-MA,TV-MA,0.5259,True
+The Fighter,R,PG-13,0.6875,False
+The Pixar Story,G,R,0.2531,False
+Drive,TV-14,TV-14,0.7168,True

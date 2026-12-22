@@ -1,0 +1,269 @@
+{
+  "rows_raw": 8790,
+  "placeholder_counts_raw": {
+    "show_id": 0,
+    "type": 0,
+    "title": 0,
+    "director": 2588,
+    "country": 287,
+    "date_added": 0,
+    "release_year": 0,
+    "rating": 0,
+    "duration": 0,
+    "listed_in": 0
+  },
+  "duplicates": {
+    "rows_before": 8790,
+    "exact_duplicates_removed": 0,
+    "duplicate_show_ids_removed": 0,
+    "near_duplicate_rows_kept": 8,
+    "near_duplicate_examples": [
+      {
+        "show_id": "s3997",
+        "title": "9-Feb",
+        "type": "TV Show",
+        "release_year": 2018,
+        "rating": "TV-14"
+      },
+      {
+        "show_id": "s5965",
+        "title": "9-Feb",
+        "type": "TV Show",
+        "release_year": 2018,
+        "rating": "TV-14"
+      },
+      {
+        "show_id": "s3372",
+        "title": "Consequences",
+        "type": "Movie",
+        "release_year": 2014,
+        "rating": "TV-MA"
+      },
+      {
+        "show_id": "s3963",
+        "title": "15-Aug",
+        "type": "Movie",
+        "release_year": 2019,
+        "rating": "TV-14"
+      },
+      {
+        "show_id": "s4523",
+        "title": "22-Jul",
+        "type": "Movie",
+        "release_year": 2018,
+        "rating": "R"
+      },
+      {
+        "show_id": "s5966",
+        "title": "22-Jul",
+        "type": "Movie",
+        "release_year": 2018,
+        "rating": "R"
+      },
+      {
+        "show_id": "s5967",
+        "title": "15-Aug",
+        "type": "Movie",
+        "release_year": 2019,
+        "rating": "TV-14"
+      },
+      {
+        "show_id": "s6530",
+        "title": "Consequences",
+        "type": "Movie",
+        "release_year": 2014,
+        "rating": "TV-MA"
+      }
+    ],
+    "rows_after": 8790
+  },
+  "target_validation": {
+    "rows_checked": 8790,
+    "missing_labels_excluded": 0,
+    "unrecognised_labels_excluded": 0,
+    "unrecognised_label_values": [],
+    "rows_usable_for_training": 8790,
+    "valid_label_set": [
+      "TV-MA",
+      "TV-14",
+      "TV-PG",
+      "TV-Y",
+      "TV-Y7",
+      "TV-Y7-FV",
+      "TV-G",
+      "G",
+      "PG",
+      "PG-13",
+      "R",
+      "NC-17",
+      "NR",
+      "UR"
+    ],
+    "labels_found": [
+      "G",
+      "NC-17",
+      "NR",
+      "PG",
+      "PG-13",
+      "R",
+      "TV-14",
+      "TV-G",
+      "TV-MA",
+      "TV-PG",
+      "TV-Y",
+      "TV-Y7",
+      "TV-Y7-FV",
+      "UR"
+    ],
+    "labels_in_valid_set_but_absent": []
+  },
+  "rows_cleaned": 8790,
+  "missing_values_after_cleaning": {
+    "show_id": 0,
+    "type": 0,
+    "title": 0,
+    "director": 2588,
+    "country": 287,
+    "date_added": 0,
+    "release_year": 0,
+    "rating": 0,
+    "duration": 0,
+    "listed_in": 0
+  },
+  "missing_percent_after_cleaning": {
+    "show_id": 0.0,
+    "type": 0.0,
+    "title": 0.0,
+    "director": 29.44,
+    "country": 3.27,
+    "date_added": 0.0,
+    "release_year": 0.0,
+    "rating": 0.0,
+    "duration": 0.0,
+    "listed_in": 0.0
+  },
+  "target_analysis": [
+    {
+      "rating": "TV-MA",
+      "count": 3205,
+      "percent": 36.462,
+      "rarity": "adequate"
+    },
+    {
+      "rating": "TV-14",
+      "count": 2157,
+      "percent": 24.539,
+      "rarity": "adequate"
+    },
+    {
+      "rating": "TV-PG",
+      "count": 861,
+      "percent": 9.795,
+      "rarity": "adequate"
+    },
+    {
+      "rating": "R",
+      "count": 799,
+      "percent": 9.09,
+      "rarity": "adequate"
+    },
+    {
+      "rating": "PG-13",
+      "count": 490,
+      "percent": 5.575,
+      "rarity": "adequate"
+    },
+    {
+      "rating": "TV-Y7",
+      "count": 333,
+      "percent": 3.788,
+      "rarity": "adequate"
+    },
+    {
+      "rating": "TV-Y",
+      "count": 306,
+      "percent": 3.481,
+      "rarity": "adequate"
+    },
+    {
+      "rating": "PG",
+      "count": 287,
+      "percent": 3.265,
+      "rarity": "adequate"
+    },
+    {
+      "rating": "TV-G",
+      "count": 220,
+      "percent": 2.503,
+      "rarity": "adequate"
+    },
+    {
+      "rating": "NR",
+      "count": 79,
+      "percent": 0.899,
+      "rarity": "adequate"
+    },
+    {
+      "rating": "G",
+      "count": 41,
+      "percent": 0.466,
+      "rarity": "adequate"
+    },
+    {
+      "rating": "TV-Y7-FV",
+      "count": 6,
+      "percent": 0.068,
+      "rarity": "very rare"
+    },
+    {
+      "rating": "NC-17",
+      "count": 3,
+      "percent": 0.034,
+      "rarity": "very rare"
+    },
+    {
+      "rating": "UR",
+      "count": 3,
+      "percent": 0.034,
+      "rarity": "very rare"
+    }
+  ],
+  "imbalance": {
+    "n_classes": 14,
+    "most_common": {
+      "rating": "TV-MA",
+      "count": 3205,
+      "percent": 36.462
+    },
+    "least_common": {
+      "rating": "UR",
+      "count": 3,
+      "percent": 0.034
+    },
+    "imbalance_ratio_max_to_min": 1068.3,
+    "majority_class_baseline_accuracy": 0.3646,
+    "rare_classes": [],
+    "very_rare_classes": [
+      "TV-Y7-FV",
+      "NC-17",
+      "UR"
+    ],
+    "rare_threshold": 30,
+    "very_rare_threshold": 10
+  },
+  "cardinality": {
+    "show_id": 8790,
+    "type": 2,
+    "title": 8786,
+    "director": 4527,
+    "country": 85,
+    "date_added": 1713,
+    "release_year": 74,
+    "rating": 14,
+    "duration": 220,
+    "listed_in": 513
+  },
+  "generated_at": "2026-12-20T21:53:53",
+  "raw_file_sha256": "90b02beeb554921f81d3b9a774d0f7766f6a65240162565f6b4082165dc2a1d3",
+  "raw_file_unchanged": true
+}
